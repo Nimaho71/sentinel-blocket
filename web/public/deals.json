@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T17:34:24.613835+00:00",
+  "generatedAt": "2026-12-01T08:25:03.608910+00:00",
   "source": "blocket",
   "perCategoryLimit": 10,
   "deals": [
@@ -13,8 +13,8 @@
       "listedAt": "2026-07-28T19:40:02",
       "condition": "Bra skick - varsamt använd",
       "math": {
-        "estimatedPartsSek": 13400,
-        "deltaSek": -6905,
+        "estimatedPartsSek": 13450,
+        "deltaSek": -6955,
         "minSampleCount": 3,
         "components": [
           {
@@ -44,8 +44,8 @@
           {
             "type": "PSU",
             "name": "750w psu",
-            "medianSek": 700,
-            "sampleCount": 31
+            "medianSek": 750,
+            "sampleCount": 34
           }
         ]
       },
@@ -112,6 +112,115 @@
       }
     },
     {
+      "id": "16826",
+      "title": "Gamingdator RTX 3060 12GB / 32GB RAM + 165Hz skärm & tillbehör",
+      "priceSek": 6495,
+      "url": "https://www.blocket.se/recommerce/forsale/item/28666254",
+      "category": "FULL_BUILD",
+      "city": "Falun",
+      "listedAt": "2026-11-30T17:32:29",
+      "condition": "Bra skick - varsamt använd",
+      "math": {
+        "estimatedPartsSek": 7399,
+        "deltaSek": -904,
+        "minSampleCount": 1,
+        "components": [
+          {
+            "type": "CPU",
+            "name": "i5-10600kf",
+            "medianSek": 800,
+            "sampleCount": 1
+          },
+          {
+            "type": "GPU",
+            "name": "rtx 3060",
+            "medianSek": 3000,
+            "sampleCount": 48
+          },
+          {
+            "type": "RAM",
+            "name": "32gb ddr4",
+            "medianSek": 2000,
+            "sampleCount": 203
+          },
+          {
+            "type": "STORAGE",
+            "name": "1tb ssd",
+            "medianSek": 1599,
+            "sampleCount": 81
+          }
+        ]
+      },
+      "ai": {
+        "summary": "A complete and well-described gaming package. The defect is limited to the keyboard, which is a minor issue for a full system purchase.",
+        "flags": [
+          {
+            "id": "tangentbord_n_got_defekt",
+            "label": "tangentbord (något defekt)",
+            "severity": "high"
+          }
+        ],
+        "confidence": 0.8
+      },
+      "fits": {
+        "ai-workstation": {
+          "profileId": "ai-workstation",
+          "verdict": "fits",
+          "met": [
+            "Nvidia GPU",
+            "12 GB VRAM",
+            "32 GB system RAM"
+          ],
+          "unmet": [],
+          "unknown": [],
+          "blockedBy": [],
+          "upgradeCostSek": 0,
+          "effectivePriceSek": 6495,
+          "metric": "VRAM cost",
+          "metricUnit": "kr/GB VRAM",
+          "metricValue": 541.25,
+          "vramCaveat": null
+        },
+        "gaming": {
+          "profileId": "gaming",
+          "verdict": "fits",
+          "met": [
+            "8 GB VRAM",
+            "16 GB system RAM"
+          ],
+          "unmet": [],
+          "unknown": [],
+          "blockedBy": [],
+          "upgradeCostSek": 0,
+          "effectivePriceSek": 6495,
+          "metric": null,
+          "metricUnit": null,
+          "metricValue": null,
+          "vramCaveat": null
+        },
+        "home-server": {
+          "profileId": "home-server",
+          "verdict": "unfit",
+          "met": [
+            "1 TB storage"
+          ],
+          "unmet": [
+            "GPU under 100 W"
+          ],
+          "unknown": [],
+          "blockedBy": [
+            "GPU under 100 W"
+          ],
+          "upgradeCostSek": 0,
+          "effectivePriceSek": 6495,
+          "metric": "Storage cost",
+          "metricUnit": "kr/TB",
+          "metricValue": 6495.0,
+          "vramCaveat": null
+        }
+      }
+    },
+    {
       "id": "2076",
       "title": "🎮 Gaming-PC med RTX 4060 Ti 16GB – 32GB RAM & Ryzen 5 3600X",
       "priceSek": 9000,
@@ -129,7 +238,7 @@
             "type": "GPU",
             "name": "rtx 4060 ti",
             "medianSek": 4000,
-            "sampleCount": 19
+            "sampleCount": 20
           },
           {
             "type": "CPU",
@@ -141,7 +250,7 @@
             "type": "RAM",
             "name": "32gb ddr4",
             "medianSek": 2000,
-            "sampleCount": 198
+            "sampleCount": 203
           },
           {
             "type": "STORAGE",
@@ -221,6 +330,109 @@
       }
     },
     {
+      "id": "16770",
+      "title": "MONSTER GAMING DATOR",
+      "priceSek": 13000,
+      "url": "https://www.blocket.se/recommerce/forsale/item/28670318",
+      "category": "FULL_BUILD",
+      "city": "Åkersberga",
+      "listedAt": "2026-11-30T20:07:30",
+      "condition": "Bra skick - varsamt använd",
+      "math": {
+        "estimatedPartsSek": 20499,
+        "deltaSek": -7499,
+        "minSampleCount": 2,
+        "components": [
+          {
+            "type": "GPU",
+            "name": "rtx 3080 ti",
+            "medianSek": 6499,
+            "sampleCount": 21
+          },
+          {
+            "type": "CPU",
+            "name": "i9-11900k",
+            "medianSek": null,
+            "sampleCount": 0
+          },
+          {
+            "type": "RAM",
+            "name": "32gb ddr4",
+            "medianSek": 2000,
+            "sampleCount": 203
+          },
+          {
+            "type": "STORAGE",
+            "name": "8tb ssd",
+            "medianSek": 12000,
+            "sampleCount": 2
+          }
+        ]
+      },
+      "ai": {
+        "summary": "Specs read directly from the listing text by pattern matching; no risk language found. Not reviewed by a model.",
+        "flags": [],
+        "confidence": 0.75
+      },
+      "fits": {
+        "ai-workstation": {
+          "profileId": "ai-workstation",
+          "verdict": "fits",
+          "met": [
+            "Nvidia GPU",
+            "12 GB VRAM",
+            "32 GB system RAM"
+          ],
+          "unmet": [],
+          "unknown": [],
+          "blockedBy": [],
+          "upgradeCostSek": 0,
+          "effectivePriceSek": 13000,
+          "metric": "VRAM cost",
+          "metricUnit": "kr/GB VRAM",
+          "metricValue": 1083.3333333333333,
+          "vramCaveat": null
+        },
+        "gaming": {
+          "profileId": "gaming",
+          "verdict": "fits",
+          "met": [
+            "8 GB VRAM",
+            "16 GB system RAM"
+          ],
+          "unmet": [],
+          "unknown": [],
+          "blockedBy": [],
+          "upgradeCostSek": 0,
+          "effectivePriceSek": 13000,
+          "metric": null,
+          "metricUnit": null,
+          "metricValue": null,
+          "vramCaveat": null
+        },
+        "home-server": {
+          "profileId": "home-server",
+          "verdict": "unfit",
+          "met": [
+            "1 TB storage"
+          ],
+          "unmet": [
+            "GPU under 100 W"
+          ],
+          "unknown": [],
+          "blockedBy": [
+            "GPU under 100 W"
+          ],
+          "upgradeCostSek": 0,
+          "effectivePriceSek": 13000,
+          "metric": "Storage cost",
+          "metricUnit": "kr/TB",
+          "metricValue": 1625.0,
+          "vramCaveat": null
+        }
+      }
+    },
+    {
       "id": "407",
       "title": "Perfekt Highend‑Dator med RTX 5070",
       "priceSek": 13000,
@@ -230,15 +442,15 @@
       "listedAt": "2026-06-27T14:33:23",
       "condition": "Mycket bra skick - som ny",
       "math": {
-        "estimatedPartsSek": 16300,
-        "deltaSek": -3300,
+        "estimatedPartsSek": 16350,
+        "deltaSek": -3350,
         "minSampleCount": 1,
         "components": [
           {
             "type": "GPU",
             "name": "rtx 5070",
             "medianSek": 8800,
-            "sampleCount": 44
+            "sampleCount": 45
           },
           {
             "type": "CPU",
@@ -250,7 +462,7 @@
             "type": "RAM",
             "name": "32gb ddr4",
             "medianSek": 2000,
-            "sampleCount": 198
+            "sampleCount": 203
           },
           {
             "type": "STORAGE",
@@ -267,8 +479,8 @@
           {
             "type": "PSU",
             "name": "750w psu",
-            "medianSek": 700,
-            "sampleCount": 31
+            "medianSek": 750,
+            "sampleCount": 34
           }
         ]
       },
@@ -345,9 +557,9 @@
       "listedAt": "2026-10-28T08:40:06",
       "condition": "Mycket bra skick - som ny",
       "math": {
-        "estimatedPartsSek": 13890,
-        "deltaSek": -400,
-        "minSampleCount": 44,
+        "estimatedPartsSek": 13995,
+        "deltaSek": -505,
+        "minSampleCount": 45,
         "components": [
           {
             "type": "CPU",
@@ -359,13 +571,13 @@
             "type": "GPU",
             "name": "rtx 5070",
             "medianSek": 8800,
-            "sampleCount": 44
+            "sampleCount": 45
           },
           {
             "type": "RAM",
             "name": "32gb ddr5",
-            "medianSek": 5090,
-            "sampleCount": 142
+            "medianSek": 5195,
+            "sampleCount": 144
           },
           {
             "type": "STORAGE",
@@ -454,15 +666,15 @@
       "listedAt": "2026-07-15T15:00:06",
       "condition": "Mycket bra skick - som ny",
       "math": {
-        "estimatedPartsSek": 18088,
-        "deltaSek": -4588,
+        "estimatedPartsSek": 18198,
+        "deltaSek": -4698,
         "minSampleCount": 2,
         "components": [
           {
             "type": "GPU",
             "name": "rtx 3080 ti",
-            "medianSek": 6389,
-            "sampleCount": 20
+            "medianSek": 6499,
+            "sampleCount": 21
           },
           {
             "type": "CPU",
@@ -474,7 +686,7 @@
             "type": "RAM",
             "name": "32gb ddr4",
             "medianSek": 2000,
-            "sampleCount": 198
+            "sampleCount": 203
           },
           {
             "type": "STORAGE",
@@ -554,127 +766,6 @@
       }
     },
     {
-      "id": "3577",
-      "title": "Speldator med RTX 5070 Ti / 7800X3D / 32GB DDR5 / 2TB M.2 SSD",
-      "priceSek": 18500,
-      "url": "https://www.blocket.se/recommerce/forsale/item/25395351",
-      "category": "FULL_BUILD",
-      "city": "Arvidsjaur",
-      "listedAt": "2026-08-04T13:39:57",
-      "condition": "Nytt skick - helt ny",
-      "math": {
-        "estimatedPartsSek": 22989,
-        "deltaSek": -4489,
-        "minSampleCount": 1,
-        "components": [
-          {
-            "type": "GPU",
-            "name": "rtx 5070 ti",
-            "medianSek": 13000,
-            "sampleCount": 37
-          },
-          {
-            "type": "CPU",
-            "name": "ryzen 7 7800x3d",
-            "medianSek": 2999,
-            "sampleCount": 10
-          },
-          {
-            "type": "RAM",
-            "name": "32gb ddr5",
-            "medianSek": 5090,
-            "sampleCount": 142
-          },
-          {
-            "type": "STORAGE",
-            "name": "2 tb kingston kc3000 nvme m.2 ssd",
-            "medianSek": null,
-            "sampleCount": 0
-          },
-          {
-            "type": "MOTHERBOARD",
-            "name": "asus tuf gaming b650-plus wifi",
-            "medianSek": 1200,
-            "sampleCount": 1
-          },
-          {
-            "type": "PSU",
-            "name": "750w psu",
-            "medianSek": 700,
-            "sampleCount": 31
-          },
-          {
-            "type": "OTHER",
-            "name": "thermalright peerless assassin black",
-            "medianSek": null,
-            "sampleCount": 0
-          }
-        ]
-      },
-      "ai": {
-        "summary": "A well-documented, newly built gaming PC. The seller offers the opportunity to test the machine on-site, which is a positive sign.",
-        "flags": [],
-        "confidence": 0.9
-      },
-      "fits": {
-        "ai-workstation": {
-          "profileId": "ai-workstation",
-          "verdict": "fits",
-          "met": [
-            "Nvidia GPU",
-            "12 GB VRAM",
-            "32 GB system RAM"
-          ],
-          "unmet": [],
-          "unknown": [],
-          "blockedBy": [],
-          "upgradeCostSek": 0,
-          "effectivePriceSek": 18500,
-          "metric": "VRAM cost",
-          "metricUnit": "kr/GB VRAM",
-          "metricValue": 1156.25,
-          "vramCaveat": null
-        },
-        "gaming": {
-          "profileId": "gaming",
-          "verdict": "fits",
-          "met": [
-            "8 GB VRAM",
-            "16 GB system RAM"
-          ],
-          "unmet": [],
-          "unknown": [],
-          "blockedBy": [],
-          "upgradeCostSek": 0,
-          "effectivePriceSek": 18500,
-          "metric": null,
-          "metricUnit": null,
-          "metricValue": null,
-          "vramCaveat": null
-        },
-        "home-server": {
-          "profileId": "home-server",
-          "verdict": "unfit",
-          "met": [],
-          "unmet": [
-            "GPU under 100 W"
-          ],
-          "unknown": [
-            "1 TB storage"
-          ],
-          "blockedBy": [
-            "GPU under 100 W"
-          ],
-          "upgradeCostSek": 0,
-          "effectivePriceSek": 18500,
-          "metric": "Storage cost",
-          "metricUnit": "kr/TB",
-          "metricValue": null,
-          "vramCaveat": null
-        }
-      }
-    },
-    {
       "id": "336",
       "title": "RTX 4090 Gaming-PC – Ryzen 9 7950X, 64GB DDR5, 2TB SSD",
       "priceSek": 37000,
@@ -710,7 +801,7 @@
             "type": "RAM",
             "name": "64gb ddr5",
             "medianSek": 9495,
-            "sampleCount": 26
+            "sampleCount": 27
           },
           {
             "type": "CPU",
@@ -805,8 +896,8 @@
       "listedAt": "2026-07-12T04:43:19",
       "condition": "Nytt skick - helt ny",
       "math": {
-        "estimatedPartsSek": 31587,
-        "deltaSek": -6587,
+        "estimatedPartsSek": 31643,
+        "deltaSek": -6643,
         "minSampleCount": 10,
         "components": [
           {
@@ -819,19 +910,19 @@
             "type": "GPU",
             "name": "rtx 5080",
             "medianSek": 19999,
-            "sampleCount": 40
+            "sampleCount": 41
           },
           {
             "type": "RAM",
             "name": "32gb ddr5",
-            "medianSek": 5090,
-            "sampleCount": 142
+            "medianSek": 5195,
+            "sampleCount": 144
           },
           {
             "type": "STORAGE",
             "name": "2tb ssd",
-            "medianSek": 2699,
-            "sampleCount": 40
+            "medianSek": 2600,
+            "sampleCount": 41
           },
           {
             "type": "MOTHERBOARD",
@@ -842,8 +933,8 @@
           {
             "type": "PSU",
             "name": "850w psu",
-            "medianSek": 800,
-            "sampleCount": 35
+            "medianSek": 850,
+            "sampleCount": 37
           },
           {
             "type": "CASE",
@@ -918,99 +1009,6 @@
           "metric": "Storage cost",
           "metricUnit": "kr/TB",
           "metricValue": 12500.0,
-          "vramCaveat": null
-        }
-      }
-    },
-    {
-      "id": "13865",
-      "title": "Intel i5-13600KF (3.50 GHz)",
-      "priceSek": 1900,
-      "url": "https://www.blocket.se/recommerce/forsale/item/28365769",
-      "category": "FULL_BUILD",
-      "city": "Lindome",
-      "listedAt": "2026-11-18T19:15:13",
-      "condition": "Mycket bra skick - som ny",
-      "math": {
-        "estimatedPartsSek": 17500,
-        "deltaSek": -15600,
-        "minSampleCount": 1,
-        "components": [
-          {
-            "type": "GPU",
-            "name": "rtx 5070 ti",
-            "medianSek": 13000,
-            "sampleCount": 37
-          },
-          {
-            "type": "CPU",
-            "name": "i5-13600kf",
-            "medianSek": 4500,
-            "sampleCount": 1
-          }
-        ]
-      },
-      "ai": {
-        "summary": "Specs read directly from the listing text by pattern matching; no risk language found. Not reviewed by a model.",
-        "flags": [],
-        "confidence": 0.75
-      },
-      "fits": {
-        "ai-workstation": {
-          "profileId": "ai-workstation",
-          "verdict": "unverified",
-          "met": [
-            "Nvidia GPU",
-            "12 GB VRAM"
-          ],
-          "unmet": [],
-          "unknown": [
-            "32 GB system RAM"
-          ],
-          "blockedBy": [],
-          "upgradeCostSek": 0,
-          "effectivePriceSek": 1900,
-          "metric": "VRAM cost",
-          "metricUnit": "kr/GB VRAM",
-          "metricValue": 118.75,
-          "vramCaveat": null
-        },
-        "gaming": {
-          "profileId": "gaming",
-          "verdict": "unverified",
-          "met": [
-            "8 GB VRAM"
-          ],
-          "unmet": [],
-          "unknown": [
-            "16 GB system RAM"
-          ],
-          "blockedBy": [],
-          "upgradeCostSek": 0,
-          "effectivePriceSek": 1900,
-          "metric": null,
-          "metricUnit": null,
-          "metricValue": null,
-          "vramCaveat": null
-        },
-        "home-server": {
-          "profileId": "home-server",
-          "verdict": "unfit",
-          "met": [],
-          "unmet": [
-            "GPU under 100 W"
-          ],
-          "unknown": [
-            "1 TB storage"
-          ],
-          "blockedBy": [
-            "GPU under 100 W"
-          ],
-          "upgradeCostSek": 0,
-          "effectivePriceSek": 1900,
-          "metric": "Storage cost",
-          "metricUnit": "kr/TB",
-          "metricValue": null,
           "vramCaveat": null
         }
       }
@@ -1218,6 +1216,99 @@
           "blockedBy": [],
           "upgradeCostSek": 0,
           "effectivePriceSek": 7000,
+          "metric": "Storage cost",
+          "metricUnit": "kr/TB",
+          "metricValue": null,
+          "vramCaveat": null
+        }
+      }
+    },
+    {
+      "id": "16745",
+      "title": "ZOTAC GAMING grafikkort med dubbla fläktar 4070 super",
+      "priceSek": 3000,
+      "url": "https://www.blocket.se/recommerce/forsale/item/28673811",
+      "category": "GPU",
+      "city": "Osby",
+      "listedAt": "2026-12-01T02:17:46",
+      "condition": "Mycket bra skick - som ny",
+      "math": {
+        "estimatedPartsSek": 7000,
+        "deltaSek": -4000,
+        "minSampleCount": 9,
+        "components": [
+          {
+            "type": "GPU",
+            "name": "rtx 4070 super",
+            "medianSek": 7000,
+            "sampleCount": 9
+          }
+        ]
+      },
+      "ai": {
+        "summary": "The price is extremely low for an RTX 4070 Super, which is a major red flag for a potential scam. The description is also very sparse.",
+        "flags": [
+          {
+            "id": "suspiciously_low_price",
+            "label": "suspiciously low price",
+            "severity": "warn"
+          }
+        ],
+        "confidence": 0.1
+      },
+      "fits": {
+        "ai-workstation": {
+          "profileId": "ai-workstation",
+          "verdict": "unverified",
+          "met": [
+            "Nvidia GPU",
+            "12 GB VRAM"
+          ],
+          "unmet": [],
+          "unknown": [
+            "32 GB system RAM"
+          ],
+          "blockedBy": [],
+          "upgradeCostSek": 0,
+          "effectivePriceSek": 3000,
+          "metric": "VRAM cost",
+          "metricUnit": "kr/GB VRAM",
+          "metricValue": 250.0,
+          "vramCaveat": null
+        },
+        "gaming": {
+          "profileId": "gaming",
+          "verdict": "unverified",
+          "met": [
+            "8 GB VRAM"
+          ],
+          "unmet": [],
+          "unknown": [
+            "16 GB system RAM"
+          ],
+          "blockedBy": [],
+          "upgradeCostSek": 0,
+          "effectivePriceSek": 3000,
+          "metric": null,
+          "metricUnit": null,
+          "metricValue": null,
+          "vramCaveat": null
+        },
+        "home-server": {
+          "profileId": "home-server",
+          "verdict": "unfit",
+          "met": [],
+          "unmet": [
+            "GPU under 100 W"
+          ],
+          "unknown": [
+            "1 TB storage"
+          ],
+          "blockedBy": [
+            "GPU under 100 W"
+          ],
+          "upgradeCostSek": 0,
+          "effectivePriceSek": 3000,
           "metric": "Storage cost",
           "metricUnit": "kr/TB",
           "metricValue": null,
@@ -1519,7 +1610,7 @@
             "type": "RAM",
             "name": "16gb ddr4",
             "medianSek": 1199,
-            "sampleCount": 342
+            "sampleCount": 345
           },
           {
             "type": "STORAGE",
@@ -1619,15 +1710,15 @@
       "listedAt": "2026-06-28T18:26:27",
       "condition": "Mycket bra skick - som ny",
       "math": {
-        "estimatedPartsSek": 6389,
-        "deltaSek": -589,
-        "minSampleCount": 20,
+        "estimatedPartsSek": 6499,
+        "deltaSek": -699,
+        "minSampleCount": 21,
         "components": [
           {
             "type": "GPU",
             "name": "rtx 3080 ti",
-            "medianSek": 6389,
-            "sampleCount": 20
+            "medianSek": 6499,
+            "sampleCount": 21
           }
         ]
       },
@@ -1795,13 +1886,13 @@
       "math": {
         "estimatedPartsSek": 8800,
         "deltaSek": -2525,
-        "minSampleCount": 44,
+        "minSampleCount": 45,
         "components": [
           {
             "type": "GPU",
             "name": "rtx 5070",
             "medianSek": 8800,
-            "sampleCount": 44
+            "sampleCount": 45
           }
         ]
       },
@@ -1871,82 +1962,65 @@
       }
     },
     {
-      "id": "8830",
-      "title": "Gamingdator / AI – RTX 3060 12GB / i7-7700K / 16GB DDR4 / Corsair 750W",
-      "priceSek": 4995,
-      "url": "https://www.blocket.se/recommerce/forsale/item/27752339",
-      "category": "FULL_BUILD",
-      "city": "Bromma",
-      "listedAt": "2026-10-27T11:32:39.465000",
-      "condition": "Bra skick - varsamt använd",
+      "id": "11269",
+      "title": "Gigabyte Geforce RTX 3080 Ti 12GB AORUS MASTER (Golden sample)",
+      "priceSek": 6499,
+      "url": "https://www.blocket.se/recommerce/forsale/item/27895563",
+      "category": "GPU",
+      "city": "Avesta",
+      "listedAt": "2026-11-01T17:32:53",
+      "condition": "Mycket bra skick - som ny",
       "math": {
-        "estimatedPartsSek": 5999,
-        "deltaSek": -1004,
-        "minSampleCount": 9,
+        "estimatedPartsSek": 6499,
+        "deltaSek": 0,
+        "minSampleCount": 21,
         "components": [
           {
             "type": "GPU",
-            "name": "rtx 3060",
-            "medianSek": 3000,
-            "sampleCount": 48
-          },
-          {
-            "type": "CPU",
-            "name": "i7-7700k",
-            "medianSek": 1100,
-            "sampleCount": 9
-          },
-          {
-            "type": "RAM",
-            "name": "16gb ddr4",
-            "medianSek": 1199,
-            "sampleCount": 342
-          },
-          {
-            "type": "PSU",
-            "name": "750w psu",
-            "medianSek": 700,
-            "sampleCount": 31
+            "name": "rtx 3080 ti",
+            "medianSek": 6499,
+            "sampleCount": 21
           }
         ]
       },
       "ai": {
-        "summary": "Specs read directly from the listing text by pattern matching; no risk language found. Not reviewed by a model.",
+        "summary": "A high-end enthusiast GPU described in excellent condition with original packaging. The seller provides detailed information about usage and maintenance.",
         "flags": [],
-        "confidence": 0.75
+        "confidence": 0.9
       },
       "fits": {
         "ai-workstation": {
           "profileId": "ai-workstation",
-          "verdict": "fits-after-upgrade",
+          "verdict": "unverified",
           "met": [
             "Nvidia GPU",
             "12 GB VRAM"
           ],
-          "unmet": [
+          "unmet": [],
+          "unknown": [
             "32 GB system RAM"
           ],
-          "unknown": [],
           "blockedBy": [],
-          "upgradeCostSek": 2000,
-          "effectivePriceSek": 6995,
+          "upgradeCostSek": 0,
+          "effectivePriceSek": 6499,
           "metric": "VRAM cost",
           "metricUnit": "kr/GB VRAM",
-          "metricValue": 582.9166666666666,
+          "metricValue": 541.5833333333334,
           "vramCaveat": null
         },
         "gaming": {
           "profileId": "gaming",
-          "verdict": "fits",
+          "verdict": "unverified",
           "met": [
-            "8 GB VRAM",
-            "16 GB system RAM"
+            "8 GB VRAM"
           ],
           "unmet": [],
-          "unknown": [],
+          "unknown": [
+            "16 GB system RAM"
+          ],
           "blockedBy": [],
           "upgradeCostSek": 0,
-          "effectivePriceSek": 4995,
+          "effectivePriceSek": 6499,
           "metric": null,
           "metricUnit": null,
           "metricValue": null,
@@ -1966,7 +2040,94 @@
             "GPU under 100 W"
           ],
           "upgradeCostSek": 0,
-          "effectivePriceSek": 4995,
+          "effectivePriceSek": 6499,
+          "metric": "Storage cost",
+          "metricUnit": "kr/TB",
+          "metricValue": null,
+          "vramCaveat": null
+        }
+      }
+    },
+    {
+      "id": "16752",
+      "title": "Asus ROG Strix GeForce RTX 4080 Super OC grafikkort",
+      "priceSek": 9200,
+      "url": "https://www.blocket.se/recommerce/forsale/item/28668488",
+      "category": "GPU",
+      "city": "Södertälje",
+      "listedAt": "2026-11-30T19:01:14",
+      "condition": "Mycket bra skick - som ny",
+      "math": {
+        "estimatedPartsSek": 12000,
+        "deltaSek": -2800,
+        "minSampleCount": 12,
+        "components": [
+          {
+            "type": "GPU",
+            "name": "rtx 4080 super",
+            "medianSek": 12000,
+            "sampleCount": 12
+          }
+        ]
+      },
+      "ai": {
+        "summary": "Specs read directly from the listing text by pattern matching; no risk language found. Not reviewed by a model.",
+        "flags": [],
+        "confidence": 0.75
+      },
+      "fits": {
+        "ai-workstation": {
+          "profileId": "ai-workstation",
+          "verdict": "unverified",
+          "met": [
+            "Nvidia GPU",
+            "12 GB VRAM"
+          ],
+          "unmet": [],
+          "unknown": [
+            "32 GB system RAM"
+          ],
+          "blockedBy": [],
+          "upgradeCostSek": 0,
+          "effectivePriceSek": 9200,
+          "metric": "VRAM cost",
+          "metricUnit": "kr/GB VRAM",
+          "metricValue": 575.0,
+          "vramCaveat": null
+        },
+        "gaming": {
+          "profileId": "gaming",
+          "verdict": "unverified",
+          "met": [
+            "8 GB VRAM"
+          ],
+          "unmet": [],
+          "unknown": [
+            "16 GB system RAM"
+          ],
+          "blockedBy": [],
+          "upgradeCostSek": 0,
+          "effectivePriceSek": 9200,
+          "metric": null,
+          "metricUnit": null,
+          "metricValue": null,
+          "vramCaveat": null
+        },
+        "home-server": {
+          "profileId": "home-server",
+          "verdict": "unfit",
+          "met": [],
+          "unmet": [
+            "GPU under 100 W"
+          ],
+          "unknown": [
+            "1 TB storage"
+          ],
+          "blockedBy": [
+            "GPU under 100 W"
+          ],
+          "upgradeCostSek": 0,
+          "effectivePriceSek": 9200,
           "metric": "Storage cost",
           "metricUnit": "kr/TB",
           "metricValue": null,
@@ -1986,13 +2147,13 @@
       "math": {
         "estimatedPartsSek": 13000,
         "deltaSek": -3500,
-        "minSampleCount": 37,
+        "minSampleCount": 38,
         "components": [
           {
             "type": "GPU",
             "name": "rtx 5070 ti",
             "medianSek": 13000,
-            "sampleCount": 37
+            "sampleCount": 38
           }
         ]
       },
@@ -2054,93 +2215,6 @@
           ],
           "upgradeCostSek": 0,
           "effectivePriceSek": 9500,
-          "metric": "Storage cost",
-          "metricUnit": "kr/TB",
-          "metricValue": null,
-          "vramCaveat": null
-        }
-      }
-    },
-    {
-      "id": "16737",
-      "title": "ASUS TUF RTX 4070 Ti SUPER OC 16GB – med originalkartong",
-      "priceSek": 9900,
-      "url": "https://www.blocket.se/recommerce/forsale/item/28650783",
-      "category": "GPU",
-      "city": "Johanneshov",
-      "listedAt": "2026-11-30T06:19:06",
-      "condition": "Mycket bra skick - som ny",
-      "math": {
-        "estimatedPartsSek": 10499,
-        "deltaSek": -599,
-        "minSampleCount": 8,
-        "components": [
-          {
-            "type": "GPU",
-            "name": "rtx 4070 ti super",
-            "medianSek": 10499,
-            "sampleCount": 8
-          }
-        ]
-      },
-      "ai": {
-        "summary": "A well-described graphics card from a reputable series. The seller provides clear information about usage and accessories.",
-        "flags": [],
-        "confidence": 1.0
-      },
-      "fits": {
-        "ai-workstation": {
-          "profileId": "ai-workstation",
-          "verdict": "unverified",
-          "met": [
-            "Nvidia GPU",
-            "12 GB VRAM"
-          ],
-          "unmet": [],
-          "unknown": [
-            "32 GB system RAM"
-          ],
-          "blockedBy": [],
-          "upgradeCostSek": 0,
-          "effectivePriceSek": 9900,
-          "metric": "VRAM cost",
-          "metricUnit": "kr/GB VRAM",
-          "metricValue": 618.75,
-          "vramCaveat": null
-        },
-        "gaming": {
-          "profileId": "gaming",
-          "verdict": "unverified",
-          "met": [
-            "8 GB VRAM"
-          ],
-          "unmet": [],
-          "unknown": [
-            "16 GB system RAM"
-          ],
-          "blockedBy": [],
-          "upgradeCostSek": 0,
-          "effectivePriceSek": 9900,
-          "metric": null,
-          "metricUnit": null,
-          "metricValue": null,
-          "vramCaveat": null
-        },
-        "home-server": {
-          "profileId": "home-server",
-          "verdict": "unfit",
-          "met": [],
-          "unmet": [
-            "GPU under 100 W"
-          ],
-          "unknown": [
-            "1 TB storage"
-          ],
-          "blockedBy": [
-            "GPU under 100 W"
-          ],
-          "upgradeCostSek": 0,
-          "effectivePriceSek": 9900,
           "metric": "Storage cost",
           "metricUnit": "kr/TB",
           "metricValue": null,
@@ -2253,13 +2327,13 @@
       "math": {
         "estimatedPartsSek": 13000,
         "deltaSek": -2000,
-        "minSampleCount": 37,
+        "minSampleCount": 38,
         "components": [
           {
             "type": "GPU",
             "name": "rtx 5070 ti",
             "medianSek": 13000,
-            "sampleCount": 37
+            "sampleCount": 38
           }
         ]
       },
@@ -2329,17 +2403,17 @@
       }
     },
     {
-      "id": "406",
-      "title": "Gamingdator RTX 3060 12gb",
+      "id": "11322",
+      "title": "Gamingdator – Ryzen 7 5800X / RTX 3060 12GB / RGB",
       "priceSek": 7500,
-      "url": "https://www.blocket.se/recommerce/forsale/item/20510980",
+      "url": "https://www.blocket.se/recommerce/forsale/item/27902799",
       "category": "FULL_BUILD",
-      "city": "Rättvik",
-      "listedAt": "2026-06-01T06:35:56",
-      "condition": "Mycket bra skick - som ny",
+      "city": "Borås",
+      "listedAt": "2026-11-01T22:25:21",
+      "condition": "Bra skick - varsamt använd",
       "math": {
-        "estimatedPartsSek": 13699,
-        "deltaSek": -6199,
+        "estimatedPartsSek": 17454,
+        "deltaSek": -9954,
         "minSampleCount": 2,
         "components": [
           {
@@ -2350,21 +2424,33 @@
           },
           {
             "type": "CPU",
-            "name": "ryzen 5 5600",
-            "medianSek": 4000,
-            "sampleCount": 3
+            "name": "ryzen 7 5800x",
+            "medianSek": 3000,
+            "sampleCount": 7
           },
           {
             "type": "RAM",
             "name": "16gb ddr4",
             "medianSek": 1199,
-            "sampleCount": 342
+            "sampleCount": 345
           },
           {
             "type": "STORAGE",
             "name": "500gb ssd",
             "medianSek": 5500,
             "sampleCount": 2
+          },
+          {
+            "type": "STORAGE",
+            "name": "500gb ssd",
+            "medianSek": 5500,
+            "sampleCount": 2
+          },
+          {
+            "type": "PSU",
+            "name": "550w psu",
+            "medianSek": 4755,
+            "sampleCount": 5
           }
         ]
       },
@@ -2413,20 +2499,21 @@
         "home-server": {
           "profileId": "home-server",
           "verdict": "unfit",
-          "met": [],
+          "met": [
+            "1 TB storage"
+          ],
           "unmet": [
-            "1 TB storage",
             "GPU under 100 W"
           ],
           "unknown": [],
           "blockedBy": [
             "GPU under 100 W"
           ],
-          "upgradeCostSek": 1599,
-          "effectivePriceSek": 9099,
+          "upgradeCostSek": 0,
+          "effectivePriceSek": 7500,
           "metric": "Storage cost",
           "metricUnit": "kr/TB",
-          "metricValue": 18198.0,
+          "metricValue": 7500.0,
           "vramCaveat": null
         }
       }
@@ -2519,65 +2606,81 @@
       }
     },
     {
-      "id": "11999",
-      "title": "MSI GeForce RTX 5080 Ventus 3X grafikkort",
-      "priceSek": 17995,
-      "url": "https://www.blocket.se/recommerce/forsale/item/28140729",
-      "category": "GPU",
-      "city": "Kalmar",
-      "listedAt": "2026-11-10T16:57:04",
-      "condition": "Mycket bra skick - som ny",
+      "id": "12457",
+      "title": "Dell OptiPlex stationär dator med skärm, högtalare, tangentbord och mus",
+      "priceSek": 3100,
+      "url": "https://www.blocket.se/recommerce/forsale/item/27990381",
+      "category": "FULL_BUILD",
+      "city": "Helsingborg",
+      "listedAt": "2026-11-05T11:32:45",
+      "condition": "Bra skick - varsamt använd",
       "math": {
-        "estimatedPartsSek": 19999,
-        "deltaSek": -2004,
-        "minSampleCount": 40,
+        "estimatedPartsSek": 11394,
+        "deltaSek": -8294,
+        "minSampleCount": 1,
         "components": [
           {
-            "type": "GPU",
-            "name": "rtx 5080",
-            "medianSek": 19999,
-            "sampleCount": 40
+            "type": "CPU",
+            "name": "i5-9500t",
+            "medianSek": 899,
+            "sampleCount": 1
+          },
+          {
+            "type": "RAM",
+            "name": "8gb ram",
+            "medianSek": 4995,
+            "sampleCount": 1
+          },
+          {
+            "type": "STORAGE",
+            "name": "500gb ssd",
+            "medianSek": 5500,
+            "sampleCount": 2
+          },
+          {
+            "type": "OTHER",
+            "name": "dell u2518d",
+            "medianSek": null,
+            "sampleCount": 0
           }
         ]
       },
       "ai": {
-        "summary": "Specs read directly from the listing text by pattern matching; no risk language found. Not reviewed by a model.",
+        "summary": "Ett komplett paket med dator, skärm och tillbehör. Specifikationerna är tydliga och verkar vara en bra lösning för kontorsbruk.",
         "flags": [],
-        "confidence": 0.75
+        "confidence": 0.9
       },
       "fits": {
         "ai-workstation": {
           "profileId": "ai-workstation",
           "verdict": "unverified",
-          "met": [
-            "Nvidia GPU",
-            "12 GB VRAM"
-          ],
+          "met": [],
           "unmet": [],
           "unknown": [
+            "Nvidia GPU",
+            "12 GB VRAM",
             "32 GB system RAM"
           ],
           "blockedBy": [],
           "upgradeCostSek": 0,
-          "effectivePriceSek": 17995,
+          "effectivePriceSek": 3100,
           "metric": "VRAM cost",
           "metricUnit": "kr/GB VRAM",
-          "metricValue": 1124.6875,
+          "metricValue": null,
           "vramCaveat": null
         },
         "gaming": {
           "profileId": "gaming",
           "verdict": "unverified",
-          "met": [
-            "8 GB VRAM"
-          ],
+          "met": [],
           "unmet": [],
           "unknown": [
+            "8 GB VRAM",
             "16 GB system RAM"
           ],
           "blockedBy": [],
           "upgradeCostSek": 0,
-          "effectivePriceSek": 17995,
+          "effectivePriceSek": 3100,
           "metric": null,
           "metricUnit": null,
           "metricValue": null,
@@ -2585,109 +2688,20 @@
         },
         "home-server": {
           "profileId": "home-server",
-          "verdict": "unfit",
+          "verdict": "fits-after-upgrade",
           "met": [],
           "unmet": [
-            "GPU under 100 W"
-          ],
-          "unknown": [
             "1 TB storage"
           ],
-          "blockedBy": [
-            "GPU under 100 W"
-          ],
-          "upgradeCostSek": 0,
-          "effectivePriceSek": 17995,
-          "metric": "Storage cost",
-          "metricUnit": "kr/TB",
-          "metricValue": null,
-          "vramCaveat": null
-        }
-      }
-    },
-    {
-      "id": "9677",
-      "title": "*PREMIUM KORT* PNY RTX 5080 ARGB EPIC-X RGB Overclocked Triple Fan 16GB",
-      "priceSek": 17999,
-      "url": "https://www.blocket.se/recommerce/forsale/item/27768990",
-      "category": "GPU",
-      "city": "Jordbro",
-      "listedAt": "2026-10-27T21:22:49",
-      "condition": null,
-      "math": {
-        "estimatedPartsSek": 19999,
-        "deltaSek": -2000,
-        "minSampleCount": 40,
-        "components": [
-          {
-            "type": "GPU",
-            "name": "rtx 5080",
-            "medianSek": 19999,
-            "sampleCount": 40
-          }
-        ]
-      },
-      "ai": {
-        "summary": "Specs read directly from the listing text by pattern matching; no risk language found. Not reviewed by a model.",
-        "flags": [],
-        "confidence": 0.75
-      },
-      "fits": {
-        "ai-workstation": {
-          "profileId": "ai-workstation",
-          "verdict": "unverified",
-          "met": [
-            "Nvidia GPU",
-            "12 GB VRAM"
-          ],
-          "unmet": [],
           "unknown": [
-            "32 GB system RAM"
+            "GPU under 100 W"
           ],
           "blockedBy": [],
-          "upgradeCostSek": 0,
-          "effectivePriceSek": 17999,
-          "metric": "VRAM cost",
-          "metricUnit": "kr/GB VRAM",
-          "metricValue": 1124.9375,
-          "vramCaveat": null
-        },
-        "gaming": {
-          "profileId": "gaming",
-          "verdict": "unverified",
-          "met": [
-            "8 GB VRAM"
-          ],
-          "unmet": [],
-          "unknown": [
-            "16 GB system RAM"
-          ],
-          "blockedBy": [],
-          "upgradeCostSek": 0,
-          "effectivePriceSek": 17999,
-          "metric": null,
-          "metricUnit": null,
-          "metricValue": null,
-          "vramCaveat": null
-        },
-        "home-server": {
-          "profileId": "home-server",
-          "verdict": "unfit",
-          "met": [],
-          "unmet": [
-            "GPU under 100 W"
-          ],
-          "unknown": [
-            "1 TB storage"
-          ],
-          "blockedBy": [
-            "GPU under 100 W"
-          ],
-          "upgradeCostSek": 0,
-          "effectivePriceSek": 17999,
+          "upgradeCostSek": 1599,
+          "effectivePriceSek": 4699,
           "metric": "Storage cost",
           "metricUnit": "kr/TB",
-          "metricValue": null,
+          "metricValue": 9398.0,
           "vramCaveat": null
         }
       }
@@ -2869,13 +2883,13 @@
       "math": {
         "estimatedPartsSek": 9495,
         "deltaSek": -3495,
-        "minSampleCount": 26,
+        "minSampleCount": 27,
         "components": [
           {
             "type": "RAM",
             "name": "64gb ddr5",
             "medianSek": 9495,
-            "sampleCount": 26
+            "sampleCount": 27
           }
         ]
       },
@@ -2957,15 +2971,15 @@
       "listedAt": "2026-06-07T15:24:41",
       "condition": "Mycket bra skick - som ny",
       "math": {
-        "estimatedPartsSek": 5090,
-        "deltaSek": -2590,
-        "minSampleCount": 142,
+        "estimatedPartsSek": 5195,
+        "deltaSek": -2695,
+        "minSampleCount": 144,
         "components": [
           {
             "type": "RAM",
             "name": "32gb ddr5",
-            "medianSek": 5090,
-            "sampleCount": 142
+            "medianSek": 5195,
+            "sampleCount": 144
           }
         ]
       },
@@ -3114,90 +3128,6 @@
       }
     },
     {
-      "id": "12880",
-      "title": "Samsung 64gb DDR5 ramminne",
-      "priceSek": 6500,
-      "url": "https://www.blocket.se/recommerce/forsale/item/28220850",
-      "category": "RAM",
-      "city": "Farsta",
-      "listedAt": "2026-11-13T18:37:46",
-      "condition": "Mycket bra skick - som ny",
-      "math": {
-        "estimatedPartsSek": 9495,
-        "deltaSek": -2995,
-        "minSampleCount": 26,
-        "components": [
-          {
-            "type": "RAM",
-            "name": "64gb ddr5",
-            "medianSek": 9495,
-            "sampleCount": 26
-          }
-        ]
-      },
-      "ai": {
-        "summary": "Specs read directly from the listing text by pattern matching; no risk language found. Not reviewed by a model.",
-        "flags": [],
-        "confidence": 0.75
-      },
-      "fits": {
-        "ai-workstation": {
-          "profileId": "ai-workstation",
-          "verdict": "unverified",
-          "met": [
-            "32 GB system RAM"
-          ],
-          "unmet": [],
-          "unknown": [
-            "Nvidia GPU",
-            "12 GB VRAM"
-          ],
-          "blockedBy": [],
-          "upgradeCostSek": 0,
-          "effectivePriceSek": 6500,
-          "metric": "VRAM cost",
-          "metricUnit": "kr/GB VRAM",
-          "metricValue": null,
-          "vramCaveat": null
-        },
-        "gaming": {
-          "profileId": "gaming",
-          "verdict": "unverified",
-          "met": [
-            "16 GB system RAM"
-          ],
-          "unmet": [],
-          "unknown": [
-            "8 GB VRAM"
-          ],
-          "blockedBy": [],
-          "upgradeCostSek": 0,
-          "effectivePriceSek": 6500,
-          "metric": null,
-          "metricUnit": null,
-          "metricValue": null,
-          "vramCaveat": null
-        },
-        "home-server": {
-          "profileId": "home-server",
-          "verdict": "unverified",
-          "met": [],
-          "unmet": [],
-          "unknown": [
-            "1 TB storage",
-            "GPU under 100 W"
-          ],
-          "blockedBy": [],
-          "upgradeCostSek": 0,
-          "effectivePriceSek": 6500,
-          "metric": "Storage cost",
-          "metricUnit": "kr/TB",
-          "metricValue": null,
-          "vramCaveat": null
-        }
-      }
-    },
-    {
       "id": "4555",
       "title": "BYTES - 9070 XT Asus Prime OC",
       "priceSek": 5678,
@@ -3280,31 +3210,42 @@
       }
     },
     {
-      "id": "15607",
-      "title": "Intel Core i7-13700k Cpu",
-      "priceSek": 3200,
-      "url": "https://www.blocket.se/recommerce/forsale/item/28572001",
-      "category": "CPU",
-      "city": "Svalöv",
-      "listedAt": "2026-11-26T19:25:20",
+      "id": "14995",
+      "title": "NVIDIA RTX A2000 PG192 6GB GDDR6",
+      "priceSek": 1000,
+      "url": "https://www.blocket.se/recommerce/forsale/item/28495801",
+      "category": "GPU",
+      "city": "Leksand",
+      "listedAt": "2026-11-23T16:28:27",
       "condition": "Mycket bra skick - som ny",
       "math": {
-        "estimatedPartsSek": 5500,
-        "deltaSek": -2300,
-        "minSampleCount": 5,
+        "estimatedPartsSek": 4000,
+        "deltaSek": -3000,
+        "minSampleCount": 2,
         "components": [
           {
-            "type": "CPU",
-            "name": "i7-13700k",
-            "medianSek": 5500,
-            "sampleCount": 5
+            "type": "GPU",
+            "name": "nvidia rtx a2000",
+            "medianSek": 4000,
+            "sampleCount": 2
           }
         ]
       },
       "ai": {
-        "summary": "Specs read directly from the listing text by pattern matching; no risk language found. Not reviewed by a model.",
-        "flags": [],
-        "confidence": 0.75
+        "summary": "This is a workstation-grade card (Nvidia RTX A2000) which uses Mini DisplayPort. Ensure your monitor setup supports this before buying.",
+        "flags": [
+          {
+            "id": "no_shipping",
+            "label": "no shipping",
+            "severity": "warn"
+          },
+          {
+            "id": "specialized_hardware",
+            "label": "specialized hardware",
+            "severity": "warn"
+          }
+        ],
+        "confidence": 0.6
       },
       "fits": {
         "ai-workstation": {
@@ -3319,7 +3260,7 @@
           ],
           "blockedBy": [],
           "upgradeCostSek": 0,
-          "effectivePriceSek": 3200,
+          "effectivePriceSek": 1000,
           "metric": "VRAM cost",
           "metricUnit": "kr/GB VRAM",
           "metricValue": null,
@@ -3336,7 +3277,7 @@
           ],
           "blockedBy": [],
           "upgradeCostSek": 0,
-          "effectivePriceSek": 3200,
+          "effectivePriceSek": 1000,
           "metric": null,
           "metricUnit": null,
           "metricValue": null,
@@ -3353,7 +3294,7 @@
           ],
           "blockedBy": [],
           "upgradeCostSek": 0,
-          "effectivePriceSek": 3200,
+          "effectivePriceSek": 1000,
           "metric": "Storage cost",
           "metricUnit": "kr/TB",
           "metricValue": null,
@@ -3371,15 +3312,15 @@
       "listedAt": "2026-11-25T21:54:22",
       "condition": "Mycket bra skick - som ny",
       "math": {
-        "estimatedPartsSek": 5090,
-        "deltaSek": -1790,
-        "minSampleCount": 142,
+        "estimatedPartsSek": 5195,
+        "deltaSek": -1895,
+        "minSampleCount": 144,
         "components": [
           {
             "type": "RAM",
             "name": "32gb ddr5",
-            "medianSek": 5090,
-            "sampleCount": 142
+            "medianSek": 5195,
+            "sampleCount": 144
           }
         ]
       },
@@ -3446,47 +3387,46 @@
       }
     },
     {
-      "id": "10420",
-      "title": "Samsung 16GB kit (2x8GB) DDR5 SO-DIMM 4800MHz till bärbar dator",
-      "priceSek": 1000,
-      "url": "https://www.blocket.se/recommerce/forsale/item/27745928",
-      "category": "RAM",
-      "city": "Göteborg",
-      "listedAt": "2026-10-27T07:02:32",
-      "condition": "Bra skick - varsamt använd",
+      "id": "3028",
+      "title": "HP GPU Nvidia RTX A2000 4GB GDDR6 Graphics Card Grafikkort för Zbook M76118-001",
+      "priceSek": 2499,
+      "url": "https://www.blocket.se/recommerce/forsale/item/24370917",
+      "category": "GPU",
+      "city": "Bunkeflostrand",
+      "listedAt": "2026-07-02T09:26:20",
+      "condition": "Mycket bra skick - som ny",
       "math": {
-        "estimatedPartsSek": 2400,
-        "deltaSek": -1400,
-        "minSampleCount": 73,
+        "estimatedPartsSek": 4000,
+        "deltaSek": -1501,
+        "minSampleCount": 2,
         "components": [
           {
-            "type": "RAM",
-            "name": "16gb ddr5",
-            "medianSek": 2400,
-            "sampleCount": 73
+            "type": "GPU",
+            "name": "nvidia rtx a2000",
+            "medianSek": 4000,
+            "sampleCount": 2
           }
         ]
       },
       "ai": {
-        "summary": "Clear description of the RAM modules including brand and specifications. Suitable for laptop or mini-PC upgrades.",
+        "summary": "This is a professional listing from a business seller. The card is a specialized workstation GPU (A2000) intended for specific HP Zbook systems; ensure compatibility before purchase.",
         "flags": [],
         "confidence": 0.9
       },
       "fits": {
         "ai-workstation": {
           "profileId": "ai-workstation",
-          "verdict": "fits-after-upgrade",
+          "verdict": "unverified",
           "met": [],
-          "unmet": [
-            "32 GB system RAM"
-          ],
+          "unmet": [],
           "unknown": [
             "Nvidia GPU",
-            "12 GB VRAM"
+            "12 GB VRAM",
+            "32 GB system RAM"
           ],
           "blockedBy": [],
-          "upgradeCostSek": 2000,
-          "effectivePriceSek": 3000,
+          "upgradeCostSek": 0,
+          "effectivePriceSek": 2499,
           "metric": "VRAM cost",
           "metricUnit": "kr/GB VRAM",
           "metricValue": null,
@@ -3495,16 +3435,15 @@
         "gaming": {
           "profileId": "gaming",
           "verdict": "unverified",
-          "met": [
-            "16 GB system RAM"
-          ],
+          "met": [],
           "unmet": [],
           "unknown": [
-            "8 GB VRAM"
+            "8 GB VRAM",
+            "16 GB system RAM"
           ],
           "blockedBy": [],
           "upgradeCostSek": 0,
-          "effectivePriceSek": 1000,
+          "effectivePriceSek": 2499,
           "metric": null,
           "metricUnit": null,
           "metricValue": null,
@@ -3521,7 +3460,7 @@
           ],
           "blockedBy": [],
           "upgradeCostSek": 0,
-          "effectivePriceSek": 1000,
+          "effectivePriceSek": 2499,
           "metric": "Storage cost",
           "metricUnit": "kr/TB",
           "metricValue": null,
@@ -3539,15 +3478,15 @@
       "listedAt": "2026-11-12T14:58:32",
       "condition": "Mycket bra skick - som ny",
       "math": {
-        "estimatedPartsSek": 5090,
-        "deltaSek": -2090,
-        "minSampleCount": 142,
+        "estimatedPartsSek": 5195,
+        "deltaSek": -2195,
+        "minSampleCount": 144,
         "components": [
           {
             "type": "RAM",
             "name": "32gb ddr5",
-            "medianSek": 5090,
-            "sampleCount": 142
+            "medianSek": 5195,
+            "sampleCount": 144
           }
         ]
       },
@@ -3612,6 +3551,90 @@
           "blockedBy": [],
           "upgradeCostSek": 0,
           "effectivePriceSek": 3000,
+          "metric": "Storage cost",
+          "metricUnit": "kr/TB",
+          "metricValue": null,
+          "vramCaveat": null
+        }
+      }
+    },
+    {
+      "id": "10420",
+      "title": "Samsung 16GB kit (2x8GB) DDR5 SO-DIMM 4800MHz till bärbar dator",
+      "priceSek": 1000,
+      "url": "https://www.blocket.se/recommerce/forsale/item/27745928",
+      "category": "RAM",
+      "city": "Göteborg",
+      "listedAt": "2026-10-27T07:02:32",
+      "condition": "Bra skick - varsamt använd",
+      "math": {
+        "estimatedPartsSek": 2400,
+        "deltaSek": -1400,
+        "minSampleCount": 74,
+        "components": [
+          {
+            "type": "RAM",
+            "name": "16gb ddr5",
+            "medianSek": 2400,
+            "sampleCount": 74
+          }
+        ]
+      },
+      "ai": {
+        "summary": "Clear description of the RAM modules including brand and specifications. Suitable for laptop or mini-PC upgrades.",
+        "flags": [],
+        "confidence": 0.9
+      },
+      "fits": {
+        "ai-workstation": {
+          "profileId": "ai-workstation",
+          "verdict": "fits-after-upgrade",
+          "met": [],
+          "unmet": [
+            "32 GB system RAM"
+          ],
+          "unknown": [
+            "Nvidia GPU",
+            "12 GB VRAM"
+          ],
+          "blockedBy": [],
+          "upgradeCostSek": 2000,
+          "effectivePriceSek": 3000,
+          "metric": "VRAM cost",
+          "metricUnit": "kr/GB VRAM",
+          "metricValue": null,
+          "vramCaveat": null
+        },
+        "gaming": {
+          "profileId": "gaming",
+          "verdict": "unverified",
+          "met": [
+            "16 GB system RAM"
+          ],
+          "unmet": [],
+          "unknown": [
+            "8 GB VRAM"
+          ],
+          "blockedBy": [],
+          "upgradeCostSek": 0,
+          "effectivePriceSek": 1000,
+          "metric": null,
+          "metricUnit": null,
+          "metricValue": null,
+          "vramCaveat": null
+        },
+        "home-server": {
+          "profileId": "home-server",
+          "verdict": "unverified",
+          "met": [],
+          "unmet": [],
+          "unknown": [
+            "1 TB storage",
+            "GPU under 100 W"
+          ],
+          "blockedBy": [],
+          "upgradeCostSek": 0,
+          "effectivePriceSek": 1000,
           "metric": "Storage cost",
           "metricUnit": "kr/TB",
           "metricValue": null,
@@ -3776,90 +3799,6 @@
           "blockedBy": [],
           "upgradeCostSek": 0,
           "effectivePriceSek": 1999,
-          "metric": "Storage cost",
-          "metricUnit": "kr/TB",
-          "metricValue": null,
-          "vramCaveat": null
-        }
-      }
-    },
-    {
-      "id": "12236",
-      "title": "Samsung RAM 64 GB DDR4",
-      "priceSek": 3700,
-      "url": "https://www.blocket.se/recommerce/forsale/item/28041797",
-      "category": "RAM",
-      "city": "Bromma",
-      "listedAt": "2026-11-07T10:18:31",
-      "condition": "Bra skick - varsamt använd",
-      "math": {
-        "estimatedPartsSek": 4950,
-        "deltaSek": -1250,
-        "minSampleCount": 18,
-        "components": [
-          {
-            "type": "RAM",
-            "name": "64gb ddr4",
-            "medianSek": 4950,
-            "sampleCount": 18
-          }
-        ]
-      },
-      "ai": {
-        "summary": "Clear listing for a pair of laptop memory modules with specific model numbers provided.",
-        "flags": [],
-        "confidence": 0.9
-      },
-      "fits": {
-        "ai-workstation": {
-          "profileId": "ai-workstation",
-          "verdict": "unverified",
-          "met": [
-            "32 GB system RAM"
-          ],
-          "unmet": [],
-          "unknown": [
-            "Nvidia GPU",
-            "12 GB VRAM"
-          ],
-          "blockedBy": [],
-          "upgradeCostSek": 0,
-          "effectivePriceSek": 3700,
-          "metric": "VRAM cost",
-          "metricUnit": "kr/GB VRAM",
-          "metricValue": null,
-          "vramCaveat": null
-        },
-        "gaming": {
-          "profileId": "gaming",
-          "verdict": "unverified",
-          "met": [
-            "16 GB system RAM"
-          ],
-          "unmet": [],
-          "unknown": [
-            "8 GB VRAM"
-          ],
-          "blockedBy": [],
-          "upgradeCostSek": 0,
-          "effectivePriceSek": 3700,
-          "metric": null,
-          "metricUnit": null,
-          "metricValue": null,
-          "vramCaveat": null
-        },
-        "home-server": {
-          "profileId": "home-server",
-          "verdict": "unverified",
-          "met": [],
-          "unmet": [],
-          "unknown": [
-            "1 TB storage",
-            "GPU under 100 W"
-          ],
-          "blockedBy": [],
-          "upgradeCostSek": 0,
-          "effectivePriceSek": 3700,
           "metric": "Storage cost",
           "metricUnit": "kr/TB",
           "metricValue": null,
@@ -4042,15 +3981,15 @@
       "listedAt": "2026-09-03T13:01:01.431000",
       "condition": "Mycket bra skick - som ny",
       "math": {
-        "estimatedPartsSek": 5090,
-        "deltaSek": -1091,
-        "minSampleCount": 142,
+        "estimatedPartsSek": 5195,
+        "deltaSek": -1196,
+        "minSampleCount": 144,
         "components": [
           {
             "type": "RAM",
             "name": "32gb ddr5",
-            "medianSek": 5090,
-            "sampleCount": 142
+            "medianSek": 5195,
+            "sampleCount": 144
           }
         ]
       },
@@ -4123,37 +4062,31 @@
       }
     },
     {
-      "id": "10479",
-      "title": "PNY 32GB DDR5 RAM-minne svart",
-      "priceSek": 3500,
-      "url": "https://www.blocket.se/recommerce/forsale/item/27403288",
+      "id": "14442",
+      "title": "Samsung DDR5 32GB (2x16GB) 4800MHz RAM",
+      "priceSek": 3900,
+      "url": "https://www.blocket.se/recommerce/forsale/item/28439417",
       "category": "RAM",
-      "city": "Trollhättan",
-      "listedAt": "2026-10-14T09:15:08",
+      "city": "Västra Frölunda",
+      "listedAt": "2026-11-21T17:16:38",
       "condition": "Mycket bra skick - som ny",
       "math": {
-        "estimatedPartsSek": 5090,
-        "deltaSek": -1590,
-        "minSampleCount": 142,
+        "estimatedPartsSek": 5195,
+        "deltaSek": -1295,
+        "minSampleCount": 144,
         "components": [
           {
             "type": "RAM",
             "name": "32gb ddr5",
-            "medianSek": 5090,
-            "sampleCount": 142
+            "medianSek": 5195,
+            "sampleCount": 144
           }
         ]
       },
       "ai": {
-        "summary": "Generic listing for PNY RAM without specific model numbers or speed details. Vague description.",
-        "flags": [
-          {
-            "id": "no_receipt",
-            "label": "no receipt",
-            "severity": "warn"
-          }
-        ],
-        "confidence": 0.6
+        "summary": "Specs read directly from the listing text by pattern matching; no risk language found. Not reviewed by a model.",
+        "flags": [],
+        "confidence": 0.75
       },
       "fits": {
         "ai-workstation": {
@@ -4169,7 +4102,7 @@
           ],
           "blockedBy": [],
           "upgradeCostSek": 0,
-          "effectivePriceSek": 3500,
+          "effectivePriceSek": 3900,
           "metric": "VRAM cost",
           "metricUnit": "kr/GB VRAM",
           "metricValue": null,
@@ -4187,7 +4120,7 @@
           ],
           "blockedBy": [],
           "upgradeCostSek": 0,
-          "effectivePriceSek": 3500,
+          "effectivePriceSek": 3900,
           "metric": null,
           "metricUnit": null,
           "metricValue": null,
@@ -4204,7 +4137,7 @@
           ],
           "blockedBy": [],
           "upgradeCostSek": 0,
-          "effectivePriceSek": 3500,
+          "effectivePriceSek": 3900,
           "metric": "Storage cost",
           "metricUnit": "kr/TB",
           "metricValue": null,
@@ -4213,37 +4146,31 @@
       }
     },
     {
-      "id": "1049",
-      "title": "Corsair ddr5 32gb 5200mhz cl40",
-      "priceSek": 3500,
-      "url": "https://www.blocket.se/recommerce/forsale/item/24455162",
+      "id": "7392",
+      "title": "Corsair Vengeance RGB DDR5 RAM-minne 32GB (16x2) 6000MHz",
+      "priceSek": 3900,
+      "url": "https://www.blocket.se/recommerce/forsale/item/25751576",
       "category": "RAM",
-      "city": "Storvreta",
-      "listedAt": "2026-07-01T06:00:27",
-      "condition": "Mycket bra skick - som ny",
+      "city": "Ödeshög",
+      "listedAt": "2026-08-16T09:32:16",
+      "condition": "Bra skick - varsamt använd",
       "math": {
-        "estimatedPartsSek": 5090,
-        "deltaSek": -1590,
-        "minSampleCount": 142,
+        "estimatedPartsSek": 5195,
+        "deltaSek": -1295,
+        "minSampleCount": 144,
         "components": [
           {
             "type": "RAM",
             "name": "32gb ddr5",
-            "medianSek": 5090,
-            "sampleCount": 142
+            "medianSek": 5195,
+            "sampleCount": 144
           }
         ]
       },
       "ai": {
-        "summary": "A simple listing for used RAM. The description is very brief, and there is no mention of original packaging or warranty.",
-        "flags": [
-          {
-            "id": "no_receipt",
-            "label": "no receipt",
-            "severity": "warn"
-          }
-        ],
-        "confidence": 0.6
+        "summary": "Specs read directly from the listing text by pattern matching; no risk language found. Not reviewed by a model.",
+        "flags": [],
+        "confidence": 0.75
       },
       "fits": {
         "ai-workstation": {
@@ -4259,7 +4186,7 @@
           ],
           "blockedBy": [],
           "upgradeCostSek": 0,
-          "effectivePriceSek": 3500,
+          "effectivePriceSek": 3900,
           "metric": "VRAM cost",
           "metricUnit": "kr/GB VRAM",
           "metricValue": null,
@@ -4277,7 +4204,7 @@
           ],
           "blockedBy": [],
           "upgradeCostSek": 0,
-          "effectivePriceSek": 3500,
+          "effectivePriceSek": 3900,
           "metric": null,
           "metricUnit": null,
           "metricValue": null,
@@ -4294,7 +4221,175 @@
           ],
           "blockedBy": [],
           "upgradeCostSek": 0,
-          "effectivePriceSek": 3500,
+          "effectivePriceSek": 3900,
+          "metric": "Storage cost",
+          "metricUnit": "kr/TB",
+          "metricValue": null,
+          "vramCaveat": null
+        }
+      }
+    },
+    {
+      "id": "14820",
+      "title": "Kingston FURY 64GB DDR4 3200MHz CL16 (2×32GB)",
+      "priceSek": 4000,
+      "url": "https://www.blocket.se/recommerce/forsale/item/28473172",
+      "category": "RAM",
+      "city": "Göteborg",
+      "listedAt": "2026-11-22T17:56:48",
+      "condition": "Mycket bra skick - som ny",
+      "math": {
+        "estimatedPartsSek": 4950,
+        "deltaSek": -950,
+        "minSampleCount": 18,
+        "components": [
+          {
+            "type": "RAM",
+            "name": "64gb ddr4",
+            "medianSek": 4950,
+            "sampleCount": 18
+          }
+        ]
+      },
+      "ai": {
+        "summary": "Standard consumer DDR4 RAM kit, clearly described and appears to be in good condition.",
+        "flags": [],
+        "confidence": 1.0
+      },
+      "fits": {
+        "ai-workstation": {
+          "profileId": "ai-workstation",
+          "verdict": "unverified",
+          "met": [
+            "32 GB system RAM"
+          ],
+          "unmet": [],
+          "unknown": [
+            "Nvidia GPU",
+            "12 GB VRAM"
+          ],
+          "blockedBy": [],
+          "upgradeCostSek": 0,
+          "effectivePriceSek": 4000,
+          "metric": "VRAM cost",
+          "metricUnit": "kr/GB VRAM",
+          "metricValue": null,
+          "vramCaveat": null
+        },
+        "gaming": {
+          "profileId": "gaming",
+          "verdict": "unverified",
+          "met": [
+            "16 GB system RAM"
+          ],
+          "unmet": [],
+          "unknown": [
+            "8 GB VRAM"
+          ],
+          "blockedBy": [],
+          "upgradeCostSek": 0,
+          "effectivePriceSek": 4000,
+          "metric": null,
+          "metricUnit": null,
+          "metricValue": null,
+          "vramCaveat": null
+        },
+        "home-server": {
+          "profileId": "home-server",
+          "verdict": "unverified",
+          "met": [],
+          "unmet": [],
+          "unknown": [
+            "1 TB storage",
+            "GPU under 100 W"
+          ],
+          "blockedBy": [],
+          "upgradeCostSek": 0,
+          "effectivePriceSek": 4000,
+          "metric": "Storage cost",
+          "metricUnit": "kr/TB",
+          "metricValue": null,
+          "vramCaveat": null
+        }
+      }
+    },
+    {
+      "id": "13666",
+      "title": "32GB DDR4 Laptop RAM 2666MHz 2x16GB SO-DIMM",
+      "priceSek": 980,
+      "url": "https://www.blocket.se/recommerce/forsale/item/28300653",
+      "category": "RAM",
+      "city": "Söderköping",
+      "listedAt": "2026-11-16T11:38:27",
+      "condition": "Bra skick - varsamt använd",
+      "math": {
+        "estimatedPartsSek": 2000,
+        "deltaSek": -1020,
+        "minSampleCount": 203,
+        "components": [
+          {
+            "type": "RAM",
+            "name": "32gb ddr4",
+            "medianSek": 2000,
+            "sampleCount": 203
+          }
+        ]
+      },
+      "ai": {
+        "summary": "Simple and clear listing for RAM modules. The specifications provided are sufficient for a buyer to verify compatibility.",
+        "flags": [],
+        "confidence": 0.9
+      },
+      "fits": {
+        "ai-workstation": {
+          "profileId": "ai-workstation",
+          "verdict": "unverified",
+          "met": [
+            "32 GB system RAM"
+          ],
+          "unmet": [],
+          "unknown": [
+            "Nvidia GPU",
+            "12 GB VRAM"
+          ],
+          "blockedBy": [],
+          "upgradeCostSek": 0,
+          "effectivePriceSek": 980,
+          "metric": "VRAM cost",
+          "metricUnit": "kr/GB VRAM",
+          "metricValue": null,
+          "vramCaveat": null
+        },
+        "gaming": {
+          "profileId": "gaming",
+          "verdict": "unverified",
+          "met": [
+            "16 GB system RAM"
+          ],
+          "unmet": [],
+          "unknown": [
+            "8 GB VRAM"
+          ],
+          "blockedBy": [],
+          "upgradeCostSek": 0,
+          "effectivePriceSek": 980,
+          "metric": null,
+          "metricUnit": null,
+          "metricValue": null,
+          "vramCaveat": null
+        },
+        "home-server": {
+          "profileId": "home-server",
+          "verdict": "unverified",
+          "met": [],
+          "unmet": [],
+          "unknown": [
+            "1 TB storage",
+            "GPU under 100 W"
+          ],
+          "blockedBy": [],
+          "upgradeCostSek": 0,
+          "effectivePriceSek": 980,
           "metric": "Storage cost",
           "metricUnit": "kr/TB",
           "metricValue": null,
@@ -4623,6 +4718,88 @@
           "blockedBy": [],
           "upgradeCostSek": 0,
           "effectivePriceSek": 3600,
+          "metric": "Storage cost",
+          "metricUnit": "kr/TB",
+          "metricValue": null,
+          "vramCaveat": null
+        }
+      }
+    },
+    {
+      "id": "1527",
+      "title": "moderkort, i5 6600k cpu, cpu kylare",
+      "priceSek": 1000,
+      "url": "https://www.blocket.se/recommerce/forsale/item/18889296",
+      "category": "CPU",
+      "city": "Västra Frölunda",
+      "listedAt": "2026-06-11T10:51:07",
+      "condition": "Bra skick - varsamt använd",
+      "math": {
+        "estimatedPartsSek": 1800,
+        "deltaSek": -800,
+        "minSampleCount": 5,
+        "components": [
+          {
+            "type": "CPU",
+            "name": "i5-6600k",
+            "medianSek": 1800,
+            "sampleCount": 5
+          }
+        ]
+      },
+      "ai": {
+        "summary": "Specs read directly from the listing text by pattern matching; no risk language found. Not reviewed by a model.",
+        "flags": [],
+        "confidence": 0.75
+      },
+      "fits": {
+        "ai-workstation": {
+          "profileId": "ai-workstation",
+          "verdict": "unverified",
+          "met": [],
+          "unmet": [],
+          "unknown": [
+            "Nvidia GPU",
+            "12 GB VRAM",
+            "32 GB system RAM"
+          ],
+          "blockedBy": [],
+          "upgradeCostSek": 0,
+          "effectivePriceSek": 1000,
+          "metric": "VRAM cost",
+          "metricUnit": "kr/GB VRAM",
+          "metricValue": null,
+          "vramCaveat": null
+        },
+        "gaming": {
+          "profileId": "gaming",
+          "verdict": "unverified",
+          "met": [],
+          "unmet": [],
+          "unknown": [
+            "8 GB VRAM",
+            "16 GB system RAM"
+          ],
+          "blockedBy": [],
+          "upgradeCostSek": 0,
+          "effectivePriceSek": 1000,
+          "metric": null,
+          "metricUnit": null,
+          "metricValue": null,
+          "vramCaveat": null
+        },
+        "home-server": {
+          "profileId": "home-server",
+          "verdict": "unverified",
+          "met": [],
+          "unmet": [],
+          "unknown": [
+            "1 TB storage",
+            "GPU under 100 W"
+          ],
+          "blockedBy": [],
+          "upgradeCostSek": 0,
+          "effectivePriceSek": 1000,
           "metric": "Storage cost",
           "metricUnit": "kr/TB",
           "metricValue": null,
@@ -5132,172 +5309,6 @@
       }
     },
     {
-      "id": "15756",
-      "title": "Kingston KC3000 1tb m2 nvme ssd",
-      "priceSek": 1350,
-      "url": "https://www.blocket.se/recommerce/forsale/item/28608931",
-      "category": "STORAGE",
-      "city": "Bromma",
-      "listedAt": "2026-11-28T13:19:59",
-      "condition": "Bra skick - varsamt använd",
-      "math": {
-        "estimatedPartsSek": 1599,
-        "deltaSek": -249,
-        "minSampleCount": 81,
-        "components": [
-          {
-            "type": "STORAGE",
-            "name": "1tb ssd",
-            "medianSek": 1599,
-            "sampleCount": 81
-          }
-        ]
-      },
-      "ai": {
-        "summary": "Specs read directly from the listing text by pattern matching; no risk language found. Not reviewed by a model.",
-        "flags": [],
-        "confidence": 0.75
-      },
-      "fits": {
-        "ai-workstation": {
-          "profileId": "ai-workstation",
-          "verdict": "unverified",
-          "met": [],
-          "unmet": [],
-          "unknown": [
-            "Nvidia GPU",
-            "12 GB VRAM",
-            "32 GB system RAM"
-          ],
-          "blockedBy": [],
-          "upgradeCostSek": 0,
-          "effectivePriceSek": 1350,
-          "metric": "VRAM cost",
-          "metricUnit": "kr/GB VRAM",
-          "metricValue": null,
-          "vramCaveat": null
-        },
-        "gaming": {
-          "profileId": "gaming",
-          "verdict": "unverified",
-          "met": [],
-          "unmet": [],
-          "unknown": [
-            "8 GB VRAM",
-            "16 GB system RAM"
-          ],
-          "blockedBy": [],
-          "upgradeCostSek": 0,
-          "effectivePriceSek": 1350,
-          "metric": null,
-          "metricUnit": null,
-          "metricValue": null,
-          "vramCaveat": null
-        },
-        "home-server": {
-          "profileId": "home-server",
-          "verdict": "unverified",
-          "met": [
-            "1 TB storage"
-          ],
-          "unmet": [],
-          "unknown": [
-            "GPU under 100 W"
-          ],
-          "blockedBy": [],
-          "upgradeCostSek": 0,
-          "effectivePriceSek": 1350,
-          "metric": "Storage cost",
-          "metricUnit": "kr/TB",
-          "metricValue": 1350.0,
-          "vramCaveat": null
-        }
-      }
-    },
-    {
-      "id": "3021",
-      "title": "MSI GeForce GTX 660 Ti Power Edition grafikkort",
-      "priceSek": 300,
-      "url": "https://www.blocket.se/recommerce/forsale/item/24250947",
-      "category": "GPU",
-      "city": "Umeå",
-      "listedAt": "2026-06-22T18:02:33",
-      "condition": "Bra skick - varsamt använd",
-      "math": {
-        "estimatedPartsSek": 499,
-        "deltaSek": -199,
-        "minSampleCount": 4,
-        "components": [
-          {
-            "type": "GPU",
-            "name": "gtx 660 ti",
-            "medianSek": 499,
-            "sampleCount": 4
-          }
-        ]
-      },
-      "ai": {
-        "summary": "Clear listing for an older mid-range card, including original packaging.",
-        "flags": [],
-        "confidence": 0.9
-      },
-      "fits": {
-        "ai-workstation": {
-          "profileId": "ai-workstation",
-          "verdict": "unverified",
-          "met": [
-            "Nvidia GPU"
-          ],
-          "unmet": [],
-          "unknown": [
-            "12 GB VRAM",
-            "32 GB system RAM"
-          ],
-          "blockedBy": [],
-          "upgradeCostSek": 0,
-          "effectivePriceSek": 300,
-          "metric": "VRAM cost",
-          "metricUnit": "kr/GB VRAM",
-          "metricValue": null,
-          "vramCaveat": null
-        },
-        "gaming": {
-          "profileId": "gaming",
-          "verdict": "unverified",
-          "met": [],
-          "unmet": [],
-          "unknown": [
-            "8 GB VRAM",
-            "16 GB system RAM"
-          ],
-          "blockedBy": [],
-          "upgradeCostSek": 0,
-          "effectivePriceSek": 300,
-          "metric": null,
-          "metricUnit": null,
-          "metricValue": null,
-          "vramCaveat": null
-        },
-        "home-server": {
-          "profileId": "home-server",
-          "verdict": "unverified",
-          "met": [],
-          "unmet": [],
-          "unknown": [
-            "1 TB storage",
-            "GPU under 100 W"
-          ],
-          "blockedBy": [],
-          "upgradeCostSek": 0,
-          "effectivePriceSek": 300,
-          "metric": "Storage cost",
-          "metricUnit": "kr/TB",
-          "metricValue": null,
-          "vramCaveat": null
-        }
-      }
-    },
-    {
       "id": "575",
       "title": "Kingston KC3000 NVMe M.2 SSD 1TB",
       "priceSek": 1500,
@@ -5727,89 +5738,6 @@
       }
     },
     {
-      "id": "14472",
-      "title": "Kingston NV2 M.2 NVMe SSD 2TB",
-      "priceSek": 2500,
-      "url": "https://www.blocket.se/recommerce/forsale/item/28408636",
-      "category": "STORAGE",
-      "city": "Sala",
-      "listedAt": "2026-11-20T15:15:56",
-      "condition": null,
-      "math": {
-        "estimatedPartsSek": 2699,
-        "deltaSek": -199,
-        "minSampleCount": 40,
-        "components": [
-          {
-            "type": "STORAGE",
-            "name": "2tb ssd",
-            "medianSek": 2699,
-            "sampleCount": 40
-          }
-        ]
-      },
-      "ai": {
-        "summary": "Specs read directly from the listing text by pattern matching; no risk language found. Not reviewed by a model.",
-        "flags": [],
-        "confidence": 0.75
-      },
-      "fits": {
-        "ai-workstation": {
-          "profileId": "ai-workstation",
-          "verdict": "unverified",
-          "met": [],
-          "unmet": [],
-          "unknown": [
-            "Nvidia GPU",
-            "12 GB VRAM",
-            "32 GB system RAM"
-          ],
-          "blockedBy": [],
-          "upgradeCostSek": 0,
-          "effectivePriceSek": 2500,
-          "metric": "VRAM cost",
-          "metricUnit": "kr/GB VRAM",
-          "metricValue": null,
-          "vramCaveat": null
-        },
-        "gaming": {
-          "profileId": "gaming",
-          "verdict": "unverified",
-          "met": [],
-          "unmet": [],
-          "unknown": [
-            "8 GB VRAM",
-            "16 GB system RAM"
-          ],
-          "blockedBy": [],
-          "upgradeCostSek": 0,
-          "effectivePriceSek": 2500,
-          "metric": null,
-          "metricUnit": null,
-          "metricValue": null,
-          "vramCaveat": null
-        },
-        "home-server": {
-          "profileId": "home-server",
-          "verdict": "unverified",
-          "met": [
-            "1 TB storage"
-          ],
-          "unmet": [],
-          "unknown": [
-            "GPU under 100 W"
-          ],
-          "blockedBy": [],
-          "upgradeCostSek": 0,
-          "effectivePriceSek": 2500,
-          "metric": "Storage cost",
-          "metricUnit": "kr/TB",
-          "metricValue": 1250.0,
-          "vramCaveat": null
-        }
-      }
-    },
-    {
       "id": "6203",
       "title": "NVIDIA GeForce GTX 760 1.5GB GDDR5 (OEM) - Toppskick!",
       "priceSek": 300,
@@ -6065,6 +5993,253 @@
       }
     },
     {
+      "id": "13975",
+      "title": "Kingston KC3000 1TB (1024GB) NVMe PCIe 4.0 M.2 SSD inkl. kylfläns – 100% hälsa",
+      "priceSek": 1599,
+      "url": "https://www.blocket.se/recommerce/forsale/item/28348707",
+      "category": "STORAGE",
+      "city": "Ekeby",
+      "listedAt": "2026-11-18T09:24:07",
+      "condition": "Bra skick - varsamt använd",
+      "math": {
+        "estimatedPartsSek": 1699,
+        "deltaSek": -100,
+        "minSampleCount": 4,
+        "components": [
+          {
+            "type": "STORAGE",
+            "name": "kingston kc3000 1tb",
+            "medianSek": 1699,
+            "sampleCount": 4
+          }
+        ]
+      },
+      "ai": {
+        "summary": "A well-documented SSD with clear health statistics and usage data. The inclusion of a heatsink is a positive detail.",
+        "flags": [],
+        "confidence": 1.0
+      },
+      "fits": {
+        "ai-workstation": {
+          "profileId": "ai-workstation",
+          "verdict": "unverified",
+          "met": [],
+          "unmet": [],
+          "unknown": [
+            "Nvidia GPU",
+            "12 GB VRAM",
+            "32 GB system RAM"
+          ],
+          "blockedBy": [],
+          "upgradeCostSek": 0,
+          "effectivePriceSek": 1599,
+          "metric": "VRAM cost",
+          "metricUnit": "kr/GB VRAM",
+          "metricValue": null,
+          "vramCaveat": null
+        },
+        "gaming": {
+          "profileId": "gaming",
+          "verdict": "unverified",
+          "met": [],
+          "unmet": [],
+          "unknown": [
+            "8 GB VRAM",
+            "16 GB system RAM"
+          ],
+          "blockedBy": [],
+          "upgradeCostSek": 0,
+          "effectivePriceSek": 1599,
+          "metric": null,
+          "metricUnit": null,
+          "metricValue": null,
+          "vramCaveat": null
+        },
+        "home-server": {
+          "profileId": "home-server",
+          "verdict": "unverified",
+          "met": [],
+          "unmet": [],
+          "unknown": [
+            "1 TB storage",
+            "GPU under 100 W"
+          ],
+          "blockedBy": [],
+          "upgradeCostSek": 0,
+          "effectivePriceSek": 1599,
+          "metric": "Storage cost",
+          "metricUnit": "kr/TB",
+          "metricValue": null,
+          "vramCaveat": null
+        }
+      }
+    },
+    {
+      "id": "5364",
+      "title": "Samsung 990 PRO SSD 1TB NVMe M.2",
+      "priceSek": 1999,
+      "url": "https://www.blocket.se/recommerce/forsale/item/25470341",
+      "category": "STORAGE",
+      "city": "Ekeby",
+      "listedAt": "2026-08-06T18:33:57",
+      "condition": "Bra skick - varsamt använd",
+      "math": {
+        "estimatedPartsSek": 2100,
+        "deltaSek": -101,
+        "minSampleCount": 5,
+        "components": [
+          {
+            "type": "STORAGE",
+            "name": "samsung 990 pro 1tb",
+            "medianSek": 2100,
+            "sampleCount": 5
+          }
+        ]
+      },
+      "ai": {
+        "summary": "Standard listing for a common SSD model. No specific concerns noted.",
+        "flags": [],
+        "confidence": 0.8
+      },
+      "fits": {
+        "ai-workstation": {
+          "profileId": "ai-workstation",
+          "verdict": "unverified",
+          "met": [],
+          "unmet": [],
+          "unknown": [
+            "Nvidia GPU",
+            "12 GB VRAM",
+            "32 GB system RAM"
+          ],
+          "blockedBy": [],
+          "upgradeCostSek": 0,
+          "effectivePriceSek": 1999,
+          "metric": "VRAM cost",
+          "metricUnit": "kr/GB VRAM",
+          "metricValue": null,
+          "vramCaveat": null
+        },
+        "gaming": {
+          "profileId": "gaming",
+          "verdict": "unverified",
+          "met": [],
+          "unmet": [],
+          "unknown": [
+            "8 GB VRAM",
+            "16 GB system RAM"
+          ],
+          "blockedBy": [],
+          "upgradeCostSek": 0,
+          "effectivePriceSek": 1999,
+          "metric": null,
+          "metricUnit": null,
+          "metricValue": null,
+          "vramCaveat": null
+        },
+        "home-server": {
+          "profileId": "home-server",
+          "verdict": "unverified",
+          "met": [],
+          "unmet": [],
+          "unknown": [
+            "1 TB storage",
+            "GPU under 100 W"
+          ],
+          "blockedBy": [],
+          "upgradeCostSek": 0,
+          "effectivePriceSek": 1999,
+          "metric": "Storage cost",
+          "metricUnit": "kr/TB",
+          "metricValue": null,
+          "vramCaveat": null
+        }
+      }
+    },
+    {
+      "id": "16838",
+      "title": "Kingston NV3 PCIe 4.0 NVMe M.2 SSD 2 TB",
+      "priceSek": 2500,
+      "url": "https://www.blocket.se/recommerce/forsale/item/28670781",
+      "category": "STORAGE",
+      "city": "Helsingborg",
+      "listedAt": "2026-11-30T20:24:40",
+      "condition": "Nytt skick - helt ny",
+      "math": {
+        "estimatedPartsSek": 2600,
+        "deltaSek": -100,
+        "minSampleCount": 41,
+        "components": [
+          {
+            "type": "STORAGE",
+            "name": "2tb ssd",
+            "medianSek": 2600,
+            "sampleCount": 41
+          }
+        ]
+      },
+      "ai": {
+        "summary": "Specs read directly from the listing text by pattern matching; no risk language found. Not reviewed by a model.",
+        "flags": [],
+        "confidence": 0.75
+      },
+      "fits": {
+        "ai-workstation": {
+          "profileId": "ai-workstation",
+          "verdict": "unverified",
+          "met": [],
+          "unmet": [],
+          "unknown": [
+            "Nvidia GPU",
+            "12 GB VRAM",
+            "32 GB system RAM"
+          ],
+          "blockedBy": [],
+          "upgradeCostSek": 0,
+          "effectivePriceSek": 2500,
+          "metric": "VRAM cost",
+          "metricUnit": "kr/GB VRAM",
+          "metricValue": null,
+          "vramCaveat": null
+        },
+        "gaming": {
+          "profileId": "gaming",
+          "verdict": "unverified",
+          "met": [],
+          "unmet": [],
+          "unknown": [
+            "8 GB VRAM",
+            "16 GB system RAM"
+          ],
+          "blockedBy": [],
+          "upgradeCostSek": 0,
+          "effectivePriceSek": 2500,
+          "metric": null,
+          "metricUnit": null,
+          "metricValue": null,
+          "vramCaveat": null
+        },
+        "home-server": {
+          "profileId": "home-server",
+          "verdict": "unverified",
+          "met": [
+            "1 TB storage"
+          ],
+          "unmet": [],
+          "unknown": [
+            "GPU under 100 W"
+          ],
+          "blockedBy": [],
+          "upgradeCostSek": 0,
+          "effectivePriceSek": 2500,
+          "metric": "Storage cost",
+          "metricUnit": "kr/TB",
+          "metricValue": 1250.0,
+          "vramCaveat": null
+        }
+      }
+    },
+    {
       "id": "4904",
       "title": "Sony PlayStation 4 spelkonsol med flera PS4-spel",
       "priceSek": 1500,
@@ -6143,88 +6318,6 @@
           "metric": "Storage cost",
           "metricUnit": "kr/TB",
           "metricValue": 1500.0,
-          "vramCaveat": null
-        }
-      }
-    },
-    {
-      "id": "7818",
-      "title": "Asus TUF Gaming B760 Plus Wifi moderkort",
-      "priceSek": 1250,
-      "url": "https://www.blocket.se/recommerce/forsale/item/27758292",
-      "category": "MOTHERBOARD",
-      "city": "Göteborg",
-      "listedAt": "2026-10-27T14:43:25",
-      "condition": null,
-      "math": {
-        "estimatedPartsSek": 1300,
-        "deltaSek": -50,
-        "minSampleCount": 2,
-        "components": [
-          {
-            "type": "MOTHERBOARD",
-            "name": "asus tuf gaming b760 plus wifi",
-            "medianSek": 1300,
-            "sampleCount": 2
-          }
-        ]
-      },
-      "ai": {
-        "summary": "A clear and well-described listing for a used motherboard.",
-        "flags": [],
-        "confidence": 0.9
-      },
-      "fits": {
-        "ai-workstation": {
-          "profileId": "ai-workstation",
-          "verdict": "unverified",
-          "met": [],
-          "unmet": [],
-          "unknown": [
-            "Nvidia GPU",
-            "12 GB VRAM",
-            "32 GB system RAM"
-          ],
-          "blockedBy": [],
-          "upgradeCostSek": 0,
-          "effectivePriceSek": 1250,
-          "metric": "VRAM cost",
-          "metricUnit": "kr/GB VRAM",
-          "metricValue": null,
-          "vramCaveat": null
-        },
-        "gaming": {
-          "profileId": "gaming",
-          "verdict": "unverified",
-          "met": [],
-          "unmet": [],
-          "unknown": [
-            "8 GB VRAM",
-            "16 GB system RAM"
-          ],
-          "blockedBy": [],
-          "upgradeCostSek": 0,
-          "effectivePriceSek": 1250,
-          "metric": null,
-          "metricUnit": null,
-          "metricValue": null,
-          "vramCaveat": null
-        },
-        "home-server": {
-          "profileId": "home-server",
-          "verdict": "unverified",
-          "met": [],
-          "unmet": [],
-          "unknown": [
-            "1 TB storage",
-            "GPU under 100 W"
-          ],
-          "blockedBy": [],
-          "upgradeCostSek": 0,
-          "effectivePriceSek": 1250,
-          "metric": "Storage cost",
-          "metricUnit": "kr/TB",
-          "metricValue": null,
           "vramCaveat": null
         }
       }
@@ -6313,31 +6406,31 @@
       }
     },
     {
-      "id": "10937",
-      "title": "Crucial P3 Plus 2TB PCIe 4.0 M.2 NVMe SSD 2000 GB",
-      "priceSek": 2500,
-      "url": "https://www.blocket.se/recommerce/forsale/item/26871343",
-      "category": "STORAGE",
-      "city": "Västra Frölunda",
-      "listedAt": "2026-09-25T10:42:45",
+      "id": "10970",
+      "title": "Gigabyte Aorus B850 Elite WiFi7 moderkort AMD Ryzen",
+      "priceSek": 1600,
+      "url": "https://www.blocket.se/recommerce/forsale/item/27312617",
+      "category": "MOTHERBOARD",
+      "city": "Lidingö",
+      "listedAt": "2026-10-11T07:50:48",
       "condition": "Mycket bra skick - som ny",
       "math": {
-        "estimatedPartsSek": 2500,
+        "estimatedPartsSek": 1600,
         "deltaSek": 0,
         "minSampleCount": 1,
         "components": [
           {
-            "type": "STORAGE",
-            "name": "2000gb ssd",
-            "medianSek": 2500,
+            "type": "MOTHERBOARD",
+            "name": "gigabyte aorus b850 elite wifi7",
+            "medianSek": 1600,
             "sampleCount": 1
           }
         ]
       },
       "ai": {
-        "summary": "Specs read directly from the listing text by pattern matching; no risk language found. Not reviewed by a model.",
+        "summary": "The listing describes a modern motherboard in good condition. Note that B850 is a chipset for upcoming/new AMD platforms.",
         "flags": [],
-        "confidence": 0.75
+        "confidence": 0.9
       },
       "fits": {
         "ai-workstation": {
@@ -6352,7 +6445,7 @@
           ],
           "blockedBy": [],
           "upgradeCostSek": 0,
-          "effectivePriceSek": 2500,
+          "effectivePriceSek": 1600,
           "metric": "VRAM cost",
           "metricUnit": "kr/GB VRAM",
           "metricValue": null,
@@ -6369,7 +6462,7 @@
           ],
           "blockedBy": [],
           "upgradeCostSek": 0,
-          "effectivePriceSek": 2500,
+          "effectivePriceSek": 1600,
           "metric": null,
           "metricUnit": null,
           "metricValue": null,
@@ -6378,19 +6471,18 @@
         "home-server": {
           "profileId": "home-server",
           "verdict": "unverified",
-          "met": [
-            "1 TB storage"
-          ],
+          "met": [],
           "unmet": [],
           "unknown": [
+            "1 TB storage",
             "GPU under 100 W"
           ],
           "blockedBy": [],
           "upgradeCostSek": 0,
-          "effectivePriceSek": 2500,
+          "effectivePriceSek": 1600,
           "metric": "Storage cost",
           "metricUnit": "kr/TB",
-          "metricValue": 1250.0,
+          "metricValue": null,
           "vramCaveat": null
         }
       }
@@ -6730,6 +6822,89 @@
       }
     },
     {
+      "id": "11700",
+      "title": "HyperX Predator 240GB M.2 PCIe SSD SHPM2280P2/240G",
+      "priceSek": 500,
+      "url": "https://www.blocket.se/recommerce/forsale/item/27922109",
+      "category": "STORAGE",
+      "city": "Stockholm",
+      "listedAt": "2026-11-02T17:31:24",
+      "condition": "Bra skick - varsamt använd",
+      "math": {
+        "estimatedPartsSek": 500,
+        "deltaSek": 0,
+        "minSampleCount": 1,
+        "components": [
+          {
+            "type": "STORAGE",
+            "name": "240gb ssd",
+            "medianSek": 500,
+            "sampleCount": 1
+          }
+        ]
+      },
+      "ai": {
+        "summary": "A straightforward listing for an older M.2 SSD. The seller provides clear technical requirements regarding PCIe support.",
+        "flags": [],
+        "confidence": 0.9
+      },
+      "fits": {
+        "ai-workstation": {
+          "profileId": "ai-workstation",
+          "verdict": "unverified",
+          "met": [],
+          "unmet": [],
+          "unknown": [
+            "Nvidia GPU",
+            "12 GB VRAM",
+            "32 GB system RAM"
+          ],
+          "blockedBy": [],
+          "upgradeCostSek": 0,
+          "effectivePriceSek": 500,
+          "metric": "VRAM cost",
+          "metricUnit": "kr/GB VRAM",
+          "metricValue": null,
+          "vramCaveat": null
+        },
+        "gaming": {
+          "profileId": "gaming",
+          "verdict": "unverified",
+          "met": [],
+          "unmet": [],
+          "unknown": [
+            "8 GB VRAM",
+            "16 GB system RAM"
+          ],
+          "blockedBy": [],
+          "upgradeCostSek": 0,
+          "effectivePriceSek": 500,
+          "metric": null,
+          "metricUnit": null,
+          "metricValue": null,
+          "vramCaveat": null
+        },
+        "home-server": {
+          "profileId": "home-server",
+          "verdict": "fits-after-upgrade",
+          "met": [],
+          "unmet": [
+            "1 TB storage"
+          ],
+          "unknown": [
+            "GPU under 100 W"
+          ],
+          "blockedBy": [],
+          "upgradeCostSek": 1599,
+          "effectivePriceSek": 2099,
+          "metric": "Storage cost",
+          "metricUnit": "kr/TB",
+          "metricValue": 8745.833333333334,
+          "vramCaveat": null
+        }
+      }
+    },
+    {
       "id": "13196",
       "title": "Moderkort",
       "priceSek": 999,
@@ -6818,6 +6993,89 @@
           "metric": "Storage cost",
           "metricUnit": "kr/TB",
           "metricValue": null,
+          "vramCaveat": null
+        }
+      }
+    },
+    {
+      "id": "13402",
+      "title": "Lenovo IdeaPad Slim 5 14\" OLED (14AHP10) Ryzen 7 (8845HS), 780M, 16GB, 1TB",
+      "priceSek": 7999,
+      "url": "https://www.blocket.se/recommerce/forsale/item/28290541",
+      "category": "STORAGE",
+      "city": "Årsta",
+      "listedAt": "2026-11-15T20:34:45",
+      "condition": "Mycket bra skick - som ny",
+      "math": {
+        "estimatedPartsSek": null,
+        "deltaSek": null,
+        "minSampleCount": 0,
+        "components": [
+          {
+            "type": "STORAGE",
+            "name": "1000gb ssd",
+            "medianSek": null,
+            "sampleCount": 0
+          }
+        ]
+      },
+      "ai": {
+        "summary": "Specs read directly from the listing text by pattern matching; no risk language found. Not reviewed by a model.",
+        "flags": [],
+        "confidence": 0.75
+      },
+      "fits": {
+        "ai-workstation": {
+          "profileId": "ai-workstation",
+          "verdict": "unverified",
+          "met": [],
+          "unmet": [],
+          "unknown": [
+            "Nvidia GPU",
+            "12 GB VRAM",
+            "32 GB system RAM"
+          ],
+          "blockedBy": [],
+          "upgradeCostSek": 0,
+          "effectivePriceSek": 7999,
+          "metric": "VRAM cost",
+          "metricUnit": "kr/GB VRAM",
+          "metricValue": null,
+          "vramCaveat": null
+        },
+        "gaming": {
+          "profileId": "gaming",
+          "verdict": "unverified",
+          "met": [],
+          "unmet": [],
+          "unknown": [
+            "8 GB VRAM",
+            "16 GB system RAM"
+          ],
+          "blockedBy": [],
+          "upgradeCostSek": 0,
+          "effectivePriceSek": 7999,
+          "metric": null,
+          "metricUnit": null,
+          "metricValue": null,
+          "vramCaveat": null
+        },
+        "home-server": {
+          "profileId": "home-server",
+          "verdict": "unverified",
+          "met": [
+            "1 TB storage"
+          ],
+          "unmet": [],
+          "unknown": [
+            "GPU under 100 W"
+          ],
+          "blockedBy": [],
+          "upgradeCostSek": 0,
+          "effectivePriceSek": 7999,
+          "metric": "Storage cost",
+          "metricUnit": "kr/TB",
+          "metricValue": 7999.0,
           "vramCaveat": null
         }
       }
@@ -7082,89 +7340,6 @@
       }
     },
     {
-      "id": "15784",
-      "title": "PNY XLR8 CS3140 2TB M.2 NVMe SSD (PCIe Gen4) – Oanvänd / 100 % hälsa!",
-      "priceSek": 2699,
-      "url": "https://www.blocket.se/recommerce/forsale/item/28584121",
-      "category": "STORAGE",
-      "city": "Ekeby",
-      "listedAt": "2026-11-27T12:43:30",
-      "condition": "Nytt skick - helt ny",
-      "math": {
-        "estimatedPartsSek": 2699,
-        "deltaSek": 0,
-        "minSampleCount": 40,
-        "components": [
-          {
-            "type": "STORAGE",
-            "name": "2tb ssd",
-            "medianSek": 2699,
-            "sampleCount": 40
-          }
-        ]
-      },
-      "ai": {
-        "summary": "Specs read directly from the listing text by pattern matching; no risk language found. Not reviewed by a model.",
-        "flags": [],
-        "confidence": 0.75
-      },
-      "fits": {
-        "ai-workstation": {
-          "profileId": "ai-workstation",
-          "verdict": "unverified",
-          "met": [],
-          "unmet": [],
-          "unknown": [
-            "Nvidia GPU",
-            "12 GB VRAM",
-            "32 GB system RAM"
-          ],
-          "blockedBy": [],
-          "upgradeCostSek": 0,
-          "effectivePriceSek": 2699,
-          "metric": "VRAM cost",
-          "metricUnit": "kr/GB VRAM",
-          "metricValue": null,
-          "vramCaveat": null
-        },
-        "gaming": {
-          "profileId": "gaming",
-          "verdict": "unverified",
-          "met": [],
-          "unmet": [],
-          "unknown": [
-            "8 GB VRAM",
-            "16 GB system RAM"
-          ],
-          "blockedBy": [],
-          "upgradeCostSek": 0,
-          "effectivePriceSek": 2699,
-          "metric": null,
-          "metricUnit": null,
-          "metricValue": null,
-          "vramCaveat": null
-        },
-        "home-server": {
-          "profileId": "home-server",
-          "verdict": "unverified",
-          "met": [
-            "1 TB storage"
-          ],
-          "unmet": [],
-          "unknown": [
-            "GPU under 100 W"
-          ],
-          "blockedBy": [],
-          "upgradeCostSek": 0,
-          "effectivePriceSek": 2699,
-          "metric": "Storage cost",
-          "metricUnit": "kr/TB",
-          "metricValue": 1349.5,
-          "vramCaveat": null
-        }
-      }
-    },
-    {
       "id": "661",
       "title": "ASUS ROG Crosshair X670E Gene mATX -  AM5 -  2‑DIMM DDR5 -  Oöppnat & Kvitto",
       "priceSek": 6499,
@@ -7337,95 +7512,6 @@
       }
     },
     {
-      "id": "3060",
-      "title": "Sällsynt Gainward GeForce GTX 660 Ti 2GB – Bra skick!",
-      "priceSek": 349,
-      "url": "https://www.blocket.se/recommerce/forsale/item/25262478",
-      "category": "GPU",
-      "city": "Hisings Backa",
-      "listedAt": "2026-07-31T05:40:22",
-      "condition": "Bra skick - varsamt använd",
-      "math": {
-        "estimatedPartsSek": 499,
-        "deltaSek": -150,
-        "minSampleCount": 4,
-        "components": [
-          {
-            "type": "GPU",
-            "name": "gtx 660 ti",
-            "medianSek": 499,
-            "sampleCount": 4
-          }
-        ]
-      },
-      "ai": {
-        "summary": "A well-described vintage/budget graphics card. The seller is transparent about cosmetic wear.",
-        "flags": [],
-        "confidence": 0.9
-      },
-      "fits": {
-        "ai-workstation": {
-          "profileId": "ai-workstation",
-          "verdict": "unfit",
-          "met": [
-            "Nvidia GPU"
-          ],
-          "unmet": [
-            "12 GB VRAM"
-          ],
-          "unknown": [
-            "32 GB system RAM"
-          ],
-          "blockedBy": [
-            "12 GB VRAM"
-          ],
-          "upgradeCostSek": 0,
-          "effectivePriceSek": 349,
-          "metric": "VRAM cost",
-          "metricUnit": "kr/GB VRAM",
-          "metricValue": 174.5,
-          "vramCaveat": null
-        },
-        "gaming": {
-          "profileId": "gaming",
-          "verdict": "unfit",
-          "met": [],
-          "unmet": [
-            "8 GB VRAM"
-          ],
-          "unknown": [
-            "16 GB system RAM"
-          ],
-          "blockedBy": [
-            "8 GB VRAM"
-          ],
-          "upgradeCostSek": 0,
-          "effectivePriceSek": 349,
-          "metric": null,
-          "metricUnit": null,
-          "metricValue": null,
-          "vramCaveat": null
-        },
-        "home-server": {
-          "profileId": "home-server",
-          "verdict": "unverified",
-          "met": [],
-          "unmet": [],
-          "unknown": [
-            "1 TB storage",
-            "GPU under 100 W"
-          ],
-          "blockedBy": [],
-          "upgradeCostSek": 0,
-          "effectivePriceSek": 349,
-          "metric": "Storage cost",
-          "metricUnit": "kr/TB",
-          "metricValue": null,
-          "vramCaveat": null
-        }
-      }
-    },
-    {
       "id": "10781",
       "title": "Nvidia cmp 90 hx: byte eller betalning",
       "priceSek": 2500,
@@ -7525,8 +7611,8 @@
       "listedAt": "2026-11-27T14:08:34",
       "condition": "Bra skick - varsamt använd",
       "math": {
-        "estimatedPartsSek": 11047,
-        "deltaSek": -8047,
+        "estimatedPartsSek": 15303,
+        "deltaSek": -12303,
         "minSampleCount": 1,
         "components": [
           {
@@ -7545,7 +7631,7 @@
             "type": "RAM",
             "name": "16gb ddr4",
             "medianSek": 1199,
-            "sampleCount": 342
+            "sampleCount": 345
           },
           {
             "type": "STORAGE",
@@ -7562,8 +7648,8 @@
           {
             "type": "PSU",
             "name": "550w psu",
-            "medianSek": 499,
-            "sampleCount": 4
+            "medianSek": 4755,
+            "sampleCount": 5
           }
         ]
       },
@@ -7754,15 +7840,15 @@
       "listedAt": "2026-09-11T09:33:25.654000",
       "condition": "Bra skick - varsamt använd",
       "math": {
-        "estimatedPartsSek": 14600,
-        "deltaSek": -8605,
+        "estimatedPartsSek": 14550,
+        "deltaSek": -8555,
         "minSampleCount": 2,
         "components": [
           {
             "type": "GPU",
             "name": "gtx 1080",
-            "medianSek": 1250,
-            "sampleCount": 29
+            "medianSek": 1200,
+            "sampleCount": 30
           },
           {
             "type": "CPU",
@@ -7856,18 +7942,18 @@
       }
     },
     {
-      "id": "978",
-      "title": "Gaming PC med RTX 2070 8GB – HP Z4 G4 Xeon / 64GB ECC / 512GB SSD / Win 11 Pro",
-      "priceSek": 5995,
-      "url": "https://www.blocket.se/recommerce/forsale/item/628773",
+      "id": "14132",
+      "title": "Gamingdator Intel Core i5-10400 | ASUS Dual GeForce RTX 2070 8GB | WiFi |",
+      "priceSek": 6500,
+      "url": "https://www.blocket.se/recommerce/forsale/item/28390117",
       "category": "FULL_BUILD",
-      "city": "Bromma",
-      "listedAt": "2026-07-28T20:55:05",
-      "condition": "Bra skick - varsamt använd",
+      "city": "Västervik",
+      "listedAt": "2026-11-19T18:50:08",
+      "condition": "Mycket bra skick - som ny",
       "math": {
-        "estimatedPartsSek": 12400,
-        "deltaSek": -6405,
-        "minSampleCount": 3,
+        "estimatedPartsSek": 14955,
+        "deltaSek": -8455,
+        "minSampleCount": 1,
         "components": [
           {
             "type": "GPU",
@@ -7877,15 +7963,15 @@
           },
           {
             "type": "CPU",
-            "name": "i7-8700",
-            "medianSek": 850,
-            "sampleCount": 5
+            "name": "i5-10400",
+            "medianSek": 600,
+            "sampleCount": 2
           },
           {
             "type": "RAM",
-            "name": "64gb ddr4",
-            "medianSek": 4950,
-            "sampleCount": 18
+            "name": "512gb ddr4",
+            "medianSek": 3700,
+            "sampleCount": 1
           },
           {
             "type": "STORAGE",
@@ -7895,9 +7981,9 @@
           },
           {
             "type": "PSU",
-            "name": "750w psu",
-            "medianSek": 700,
-            "sampleCount": 31
+            "name": "550w psu",
+            "medianSek": 4755,
+            "sampleCount": 5
           }
         ]
       },
@@ -7922,10 +8008,10 @@
             "12 GB VRAM"
           ],
           "upgradeCostSek": 0,
-          "effectivePriceSek": 5995,
+          "effectivePriceSek": 6500,
           "metric": "VRAM cost",
           "metricUnit": "kr/GB VRAM",
-          "metricValue": 749.375,
+          "metricValue": 812.5,
           "vramCaveat": null
         },
         "gaming": {
@@ -7939,7 +8025,7 @@
           "unknown": [],
           "blockedBy": [],
           "upgradeCostSek": 0,
-          "effectivePriceSek": 5995,
+          "effectivePriceSek": 6500,
           "metric": null,
           "metricUnit": null,
           "metricValue": null,
@@ -7958,99 +8044,121 @@
             "GPU under 100 W"
           ],
           "upgradeCostSek": 1599,
-          "effectivePriceSek": 7594,
+          "effectivePriceSek": 8099,
           "metric": "Storage cost",
           "metricUnit": "kr/TB",
-          "metricValue": 14832.03125,
+          "metricValue": 15818.359375,
           "vramCaveat": null
         }
       }
     },
     {
-      "id": "1653",
-      "title": "Gaming PC med RTX 2070 SUPER – HP Z4 G4 Xeon / 64GB ECC / 512GB SSD / Win 11 Pro",
-      "priceSek": 6495,
-      "url": "https://www.blocket.se/recommerce/forsale/item/24430657",
+      "id": "13206",
+      "title": "Stationär speldator \"Cepter E-Sport R165\"",
+      "priceSek": 3500,
+      "url": "https://www.blocket.se/recommerce/forsale/item/18812936",
       "category": "FULL_BUILD",
-      "city": "Bromma",
-      "listedAt": "2026-06-30T05:58:44.722000",
-      "condition": "Bra skick - varsamt använd",
+      "city": "Sölvesborg",
+      "listedAt": "2026-11-14T10:51:59",
+      "condition": "Mycket bra skick - som ny",
       "math": {
-        "estimatedPartsSek": 12430,
-        "deltaSek": -5935,
-        "minSampleCount": 3,
+        "estimatedPartsSek": 8654,
+        "deltaSek": -5154,
+        "minSampleCount": 1,
         "components": [
           {
             "type": "GPU",
-            "name": "rtx 2070 super",
-            "medianSek": 2030,
-            "sampleCount": 19
+            "name": "gtx 1650",
+            "medianSek": 700,
+            "sampleCount": 28
           },
           {
             "type": "CPU",
-            "name": "i7-8700",
+            "name": "ryzen 5 5500",
             "medianSek": 850,
-            "sampleCount": 5
+            "sampleCount": 4
           },
           {
             "type": "RAM",
-            "name": "64gb ddr4",
-            "medianSek": 4950,
-            "sampleCount": 18
+            "name": "16 gb 3200 mhz",
+            "medianSek": null,
+            "sampleCount": 0
           },
           {
             "type": "STORAGE",
-            "name": "512gb ssd",
-            "medianSek": 3900,
-            "sampleCount": 3
+            "name": "1tb ssd",
+            "medianSek": 1599,
+            "sampleCount": 81
+          },
+          {
+            "type": "CASE",
+            "name": "azza spectra",
+            "medianSek": null,
+            "sampleCount": 0
+          },
+          {
+            "type": "OTHER",
+            "name": "arctic alpine 23",
+            "medianSek": null,
+            "sampleCount": 0
+          },
+          {
+            "type": "MOTHERBOARD",
+            "name": "asus prime a520m-k",
+            "medianSek": 750,
+            "sampleCount": 1
           },
           {
             "type": "PSU",
-            "name": "750w psu",
-            "medianSek": 700,
-            "sampleCount": 31
+            "name": "550w psu",
+            "medianSek": 4755,
+            "sampleCount": 5
           }
         ]
       },
       "ai": {
-        "summary": "Specs read directly from the listing text by pattern matching; no risk language found. Not reviewed by a model.",
+        "summary": "A clearly described, modern entry-level gaming PC with all components listed. The seller provides purchase history and clear specs.",
         "flags": [],
-        "confidence": 0.75
+        "confidence": 0.9
       },
       "fits": {
         "ai-workstation": {
           "profileId": "ai-workstation",
           "verdict": "unfit",
           "met": [
-            "Nvidia GPU",
-            "32 GB system RAM"
+            "Nvidia GPU"
           ],
           "unmet": [
             "12 GB VRAM"
           ],
-          "unknown": [],
+          "unknown": [
+            "32 GB system RAM"
+          ],
           "blockedBy": [
             "12 GB VRAM"
           ],
           "upgradeCostSek": 0,
-          "effectivePriceSek": 6495,
+          "effectivePriceSek": 3500,
           "metric": "VRAM cost",
           "metricUnit": "kr/GB VRAM",
-          "metricValue": 811.875,
+          "metricValue": 875.0,
           "vramCaveat": null
         },
         "gaming": {
           "profileId": "gaming",
-          "verdict": "fits",
-          "met": [
-            "8 GB VRAM",
+          "verdict": "unfit",
+          "met": [],
+          "unmet": [
+            "8 GB VRAM"
+          ],
+          "unknown": [
             "16 GB system RAM"
           ],
-          "unmet": [],
-          "unknown": [],
-          "blockedBy": [],
+          "blockedBy": [
+            "8 GB VRAM"
+          ],
           "upgradeCostSek": 0,
-          "effectivePriceSek": 6495,
+          "effectivePriceSek": 3500,
           "metric": null,
           "metricUnit": null,
           "metricValue": null,
@@ -8058,21 +8166,19 @@
         },
         "home-server": {
           "profileId": "home-server",
-          "verdict": "unfit",
-          "met": [],
-          "unmet": [
+          "verdict": "fits",
+          "met": [
             "1 TB storage",
             "GPU under 100 W"
           ],
+          "unmet": [],
           "unknown": [],
-          "blockedBy": [
-            "GPU under 100 W"
-          ],
-          "upgradeCostSek": 1599,
-          "effectivePriceSek": 8094,
+          "blockedBy": [],
+          "upgradeCostSek": 0,
+          "effectivePriceSek": 3500,
           "metric": "Storage cost",
           "metricUnit": "kr/TB",
-          "metricValue": 15808.59375,
+          "metricValue": 3500.0,
           "vramCaveat": null
         }
       }
@@ -8302,137 +8408,6 @@
       }
     },
     {
-      "id": "13206",
-      "title": "Stationär speldator \"Cepter E-Sport R165\"",
-      "priceSek": 3500,
-      "url": "https://www.blocket.se/recommerce/forsale/item/18812936",
-      "category": "FULL_BUILD",
-      "city": "Sölvesborg",
-      "listedAt": "2026-11-14T10:51:59",
-      "condition": "Mycket bra skick - som ny",
-      "math": {
-        "estimatedPartsSek": 4398,
-        "deltaSek": -898,
-        "minSampleCount": 1,
-        "components": [
-          {
-            "type": "GPU",
-            "name": "gtx 1650",
-            "medianSek": 700,
-            "sampleCount": 28
-          },
-          {
-            "type": "CPU",
-            "name": "ryzen 5 5500",
-            "medianSek": 850,
-            "sampleCount": 4
-          },
-          {
-            "type": "RAM",
-            "name": "16 gb 3200 mhz",
-            "medianSek": null,
-            "sampleCount": 0
-          },
-          {
-            "type": "STORAGE",
-            "name": "1tb ssd",
-            "medianSek": 1599,
-            "sampleCount": 81
-          },
-          {
-            "type": "CASE",
-            "name": "azza spectra",
-            "medianSek": null,
-            "sampleCount": 0
-          },
-          {
-            "type": "OTHER",
-            "name": "arctic alpine 23",
-            "medianSek": null,
-            "sampleCount": 0
-          },
-          {
-            "type": "MOTHERBOARD",
-            "name": "asus prime a520m-k",
-            "medianSek": 750,
-            "sampleCount": 1
-          },
-          {
-            "type": "PSU",
-            "name": "550w psu",
-            "medianSek": 499,
-            "sampleCount": 4
-          }
-        ]
-      },
-      "ai": {
-        "summary": "A clearly described, modern entry-level gaming PC with all components listed. The seller provides purchase history and clear specs.",
-        "flags": [],
-        "confidence": 0.9
-      },
-      "fits": {
-        "ai-workstation": {
-          "profileId": "ai-workstation",
-          "verdict": "unfit",
-          "met": [
-            "Nvidia GPU"
-          ],
-          "unmet": [
-            "12 GB VRAM"
-          ],
-          "unknown": [
-            "32 GB system RAM"
-          ],
-          "blockedBy": [
-            "12 GB VRAM"
-          ],
-          "upgradeCostSek": 0,
-          "effectivePriceSek": 3500,
-          "metric": "VRAM cost",
-          "metricUnit": "kr/GB VRAM",
-          "metricValue": 875.0,
-          "vramCaveat": null
-        },
-        "gaming": {
-          "profileId": "gaming",
-          "verdict": "unfit",
-          "met": [],
-          "unmet": [
-            "8 GB VRAM"
-          ],
-          "unknown": [
-            "16 GB system RAM"
-          ],
-          "blockedBy": [
-            "8 GB VRAM"
-          ],
-          "upgradeCostSek": 0,
-          "effectivePriceSek": 3500,
-          "metric": null,
-          "metricUnit": null,
-          "metricValue": null,
-          "vramCaveat": null
-        },
-        "home-server": {
-          "profileId": "home-server",
-          "verdict": "fits",
-          "met": [
-            "1 TB storage",
-            "GPU under 100 W"
-          ],
-          "unmet": [],
-          "unknown": [],
-          "blockedBy": [],
-          "upgradeCostSek": 0,
-          "effectivePriceSek": 3500,
-          "metric": "Storage cost",
-          "metricUnit": "kr/TB",
-          "metricValue": 3500.0,
-          "vramCaveat": null
-        }
-      }
-    },
-    {
       "id": "8854",
       "title": "Gamingdator Ryzen 5 5500 / RX 6600 XT / 32GB RAM / 1,8TB SSD",
       "priceSek": 7500,
@@ -8462,7 +8437,7 @@
             "type": "RAM",
             "name": "32gb ddr4",
             "medianSek": 2000,
-            "sampleCount": 198
+            "sampleCount": 203
           },
           {
             "type": "STORAGE",
@@ -8656,8 +8631,8 @@
       "listedAt": "2026-11-09T09:56:30",
       "condition": "Bra skick - varsamt använd",
       "math": {
-        "estimatedPartsSek": 12998,
-        "deltaSek": -5858,
+        "estimatedPartsSek": 17254,
+        "deltaSek": -10114,
         "minSampleCount": 2,
         "components": [
           {
@@ -8682,7 +8657,7 @@
             "type": "RAM",
             "name": "16gb ddr4",
             "medianSek": 1199,
-            "sampleCount": 342
+            "sampleCount": 345
           },
           {
             "type": "STORAGE",
@@ -8693,8 +8668,8 @@
           {
             "type": "PSU",
             "name": "550w psu",
-            "medianSek": 499,
-            "sampleCount": 4
+            "medianSek": 4755,
+            "sampleCount": 5
           },
           {
             "type": "CASE",
@@ -8781,6 +8756,134 @@
       }
     },
     {
+      "id": "11325",
+      "title": "Gamingdator: 3060 TI, 9700K, 16 Gb, 500 Gb",
+      "priceSek": 7390,
+      "url": "https://www.blocket.se/recommerce/forsale/item/27965226",
+      "category": "FULL_BUILD",
+      "city": "Västerås",
+      "listedAt": "2026-11-04T11:08:17",
+      "condition": "Bra skick - varsamt använd",
+      "math": {
+        "estimatedPartsSek": 17254,
+        "deltaSek": -9864,
+        "minSampleCount": 2,
+        "components": [
+          {
+            "type": "GPU",
+            "name": "rtx 3060 ti",
+            "medianSek": 2800,
+            "sampleCount": 45
+          },
+          {
+            "type": "CPU",
+            "name": "i7-9700k",
+            "medianSek": 3000,
+            "sampleCount": 4
+          },
+          {
+            "type": "MOTHERBOARD",
+            "name": "asus rog strix z390-f",
+            "medianSek": null,
+            "sampleCount": 0
+          },
+          {
+            "type": "RAM",
+            "name": "16gb ddr4",
+            "medianSek": 1199,
+            "sampleCount": 345
+          },
+          {
+            "type": "STORAGE",
+            "name": "500gb ssd",
+            "medianSek": 5500,
+            "sampleCount": 2
+          },
+          {
+            "type": "PSU",
+            "name": "550w psu",
+            "medianSek": 4755,
+            "sampleCount": 5
+          }
+        ]
+      },
+      "ai": {
+        "summary": "A well-tested and clean build, but the GPU has a specific limitation (DisplayPort only) and the seller requires prepayment if shipping. The hardware is older (9th gen Intel) but balanced for 1080p.",
+        "flags": [
+          {
+            "id": "displayport_only",
+            "label": "Displayport only",
+            "severity": "warn"
+          },
+          {
+            "id": "f_rskottsbetalning_via_swish",
+            "label": "förskottsbetalning via swish",
+            "severity": "warn"
+          }
+        ],
+        "confidence": 0.7
+      },
+      "fits": {
+        "ai-workstation": {
+          "profileId": "ai-workstation",
+          "verdict": "unfit",
+          "met": [
+            "Nvidia GPU"
+          ],
+          "unmet": [
+            "12 GB VRAM",
+            "32 GB system RAM"
+          ],
+          "unknown": [],
+          "blockedBy": [
+            "12 GB VRAM"
+          ],
+          "upgradeCostSek": 2000,
+          "effectivePriceSek": 9390,
+          "metric": "VRAM cost",
+          "metricUnit": "kr/GB VRAM",
+          "metricValue": 1173.75,
+          "vramCaveat": null
+        },
+        "gaming": {
+          "profileId": "gaming",
+          "verdict": "fits",
+          "met": [
+            "8 GB VRAM",
+            "16 GB system RAM"
+          ],
+          "unmet": [],
+          "unknown": [],
+          "blockedBy": [],
+          "upgradeCostSek": 0,
+          "effectivePriceSek": 7390,
+          "metric": null,
+          "metricUnit": null,
+          "metricValue": null,
+          "vramCaveat": null
+        },
+        "home-server": {
+          "profileId": "home-server",
+          "verdict": "unfit",
+          "met": [],
+          "unmet": [
+            "1 TB storage",
+            "GPU under 100 W"
+          ],
+          "unknown": [],
+          "blockedBy": [
+            "GPU under 100 W"
+          ],
+          "upgradeCostSek": 1599,
+          "effectivePriceSek": 8989,
+          "metric": "Storage cost",
+          "metricUnit": "kr/TB",
+          "metricValue": 17978.0,
+          "vramCaveat": null
+        }
+      }
+    },
+    {
       "id": "8283",
       "title": "Lenovo stationär dator, nvidia 1650 super gpu, intel i5-9600, 8gb av Ram minne",
       "priceSek": 3000,
@@ -8790,8 +8893,8 @@
       "listedAt": "2026-10-10T09:31:09",
       "condition": "Okej skick - synligt använd",
       "math": {
-        "estimatedPartsSek": 3523,
-        "deltaSek": -523,
+        "estimatedPartsSek": 3623,
+        "deltaSek": -623,
         "minSampleCount": 2,
         "components": [
           {
@@ -8803,8 +8906,8 @@
           {
             "type": "RAM",
             "name": "8gb ddr4",
-            "medianSek": 500,
-            "sampleCount": 25
+            "medianSek": 600,
+            "sampleCount": 26
           },
           {
             "type": "STORAGE",
@@ -9131,8 +9234,8 @@
       "listedAt": "2026-08-31T17:45:11",
       "condition": "Mycket bra skick - som ny",
       "math": {
-        "estimatedPartsSek": 3999,
-        "deltaSek": -99,
+        "estimatedPartsSek": 4099,
+        "deltaSek": -199,
         "minSampleCount": 3,
         "components": [
           {
@@ -9156,8 +9259,8 @@
           {
             "type": "RAM",
             "name": "8gb ddr4",
-            "medianSek": 500,
-            "sampleCount": 25
+            "medianSek": 600,
+            "sampleCount": 26
           }
         ]
       },
@@ -9256,7 +9359,7 @@
             "type": "RAM",
             "name": "16gb ddr4",
             "medianSek": 1199,
-            "sampleCount": 342
+            "sampleCount": 345
           },
           {
             "type": "STORAGE",
